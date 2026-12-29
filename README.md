@@ -28,25 +28,18 @@ Mở PowerShell trong thư mục dự án. Dùng Python 64 bit và môi trườn
 ~~~powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-mkdir input
 ~~~
 
-Đặt hai PDF gốc vào thư mục input, giữ nguyên tên để nhận diện khóa và đối chiếu số liệu.
+## Chạy ngay với dữ liệu có sẵn
 
-- FIE_Công nghệ thông tin 150TC_K25_English.pdf
-- 9. INFORMATION TECHNOLOGY_K21.pdf
-
-Git chỉ chứa mã nguồn, bộ câu hỏi và kết quả tham chiếu. PDF và kho đã dựng được lưu riêng. Nếu đã có bản lưu, giải nén sao cho snapshots/G1/corpus_snapshot.json nằm ngay dưới thư mục dự án theo đúng đường dẫn trên và bỏ qua lệnh `python -m offline.build_index`.
-
-## Nạp tài liệu và hỏi đáp
+Kho Git đã có [hai PDF gốc](input/), [G0](snapshots/G0/) gồm 889 đoạn K25 và [G1](snapshots/G1/) gồm 1.386 đoạn K25 và K21 theo vùng. Chương trình hỏi đáp dùng G1. Sau khi cài thư viện, bạn có thể chạy trực tiếp. Lần đầu vẫn cần Internet để tải các mô hình chưa có trên máy.
 
 ~~~powershell
-.\.venv\Scripts\python.exe -m offline.build_index
 .\.venv\Scripts\python.exe -m offline.snapshot verify G1
 .\Chay-RAG.cmd
 ~~~
 
-Trên Linux hoặc macOS, kích hoạt môi trường ảo rồi chạy python -m offline.build_index và python -m online.answer. Luôn chạy từ thư mục gốc.
+Trên Linux hoặc macOS, kích hoạt môi trường ảo rồi chạy `python -m online.answer` từ thư mục dự án.
 
 Thử nhập lần lượt
 
@@ -61,7 +54,11 @@ Còn K25 thì sao?
 
 /trace bật hoặc tắt phần bằng chứng và bản sinh. /new xóa ngữ cảnh hội thoại. /exit kết thúc phiên.
 
-Dùng python -m offline.snapshot restore G0 --to restored-G0 trong môi trường đã kích hoạt để khôi phục ra thư mục mới. Khi thay PDF, giữ bản lưu cũ và dựng lại trong bản sao sạch để tránh ghi đè.
+## Kiểm tra và dựng lại kho
+
+Chạy `python -m offline.build_index` trong môi trường ảo đã kích hoạt. Khi G0 và G1 đã có sẵn, lệnh kiểm tra bản lưu và đối chiếu PDF trong `input/`. Để chạy lại từ đầu, dùng một bản sao dự án riêng và đổi tên thư mục `snapshots` trong bản sao trước khi chạy lệnh. Giữ nguyên tên hai PDF có ký hiệu K21 và K25.
+
+Lệnh `python -m offline.snapshot restore G0 --to restored-G0` khôi phục kho K25 vào thư mục mới. Mỗi snapshot chứa bản sao PDF để có thể khôi phục độc lập. Git lưu chung nội dung các tệp giống hệt nhau.
 
 ## Đánh giá
 

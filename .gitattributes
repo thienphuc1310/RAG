@@ -3,3 +3,7 @@
 *.md text eol=lf
 *.json -text whitespace=cr-at-eol
 *.csv text eol=lf
+
+*.pdf binary
+*.npy binary
+snapshots/**/*.json -text

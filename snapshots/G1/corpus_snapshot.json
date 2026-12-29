@@ -1,0 +1,56 @@
+{
+  "snapshot": "G1",
+  "created_utc": "2026-12-29T20:55:59.381335+00:00",
+  "documents": [
+    {
+      "id": "D001",
+      "source": "data/fie/9. INFORMATION TECHNOLOGY_K21.pdf",
+      "sha256": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0"
+    },
+    {
+      "id": "D002",
+      "source": "data/fie/FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "sha256": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6"
+    }
+  ],
+  "indices": {
+    "fie": {
+      "model": "intfloat/multilingual-e5-small",
+      "config": {
+        "method": "article",
+        "size": 100,
+        "overlap": 15,
+        "raw": false
+      },
+      "shape": [
+        1386,
+        384
+      ],
+      "pages": 56
+    },
+    "fie-flat": {
+      "model": "intfloat/multilingual-e5-small",
+      "config": {
+        "method": "article",
+        "size": 100,
+        "overlap": 15,
+        "raw": false
+      },
+      "shape": [
+        197,
+        384
+      ],
+      "pages": 56
+    }
+  },
+  "files": {
+    "data/fie/9. INFORMATION TECHNOLOGY_K21.pdf": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+    "data/fie/FIE_Công nghệ thông tin 150TC_K25_English.pdf": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+    "runs/fie/index/index.json": "564aba2948f4f5a877277116f0c03b4a738d568de2921fbb0945a9ca7723cf22",
+    "runs/fie/index/pages.json": "9744a25795f95a3006b1801848eba54434e8892fc67021b340caab6887f53408",
+    "runs/fie/index/vectors.npy": "cecaedc43013bf784e5360ca92798306d065951710b3f739fbf1ee6e98bdc72f",
+    "runs/fie-flat/index/index.json": "e9846190c768d95232cfb7ec968185126218ded21b4649164ea7961ffae9bb60",
+    "runs/fie-flat/index/pages.json": "5cc087e12871684db070bed4d0dbc12fda5dd6eb1e952a7809d381bcb142ba1a",
+    "runs/fie-flat/index/vectors.npy": "f5e73ee268410bb5a882a632ee1ba71d3fef6ab2ccb19094375e92f49c55b09b"
+  }
+}

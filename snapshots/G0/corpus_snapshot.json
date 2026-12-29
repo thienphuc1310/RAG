@@ -1,0 +1,50 @@
+{
+  "snapshot": "G0",
+  "created_utc": "2026-12-29T20:56:03.599367+00:00",
+  "documents": [
+    {
+      "id": "D001",
+      "source": "data/fie/FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "sha256": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6"
+    }
+  ],
+  "indices": {
+    "fie": {
+      "model": "intfloat/multilingual-e5-small",
+      "config": {
+        "method": "article",
+        "size": 100,
+        "overlap": 15,
+        "raw": false
+      },
+      "shape": [
+        889,
+        384
+      ],
+      "pages": 34
+    },
+    "fie-flat": {
+      "model": "intfloat/multilingual-e5-small",
+      "config": {
+        "method": "article",
+        "size": 100,
+        "overlap": 15,
+        "raw": false
+      },
+      "shape": [
+        122,
+        384
+      ],
+      "pages": 34
+    }
+  },
+  "files": {
+    "data/fie/FIE_Công nghệ thông tin 150TC_K25_English.pdf": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+    "runs/fie/index/index.json": "d467e061e8311b94da3358139c281f56760d4223ab5b3bf2b6017b414356d5e4",
+    "runs/fie/index/pages.json": "bd904425ccf7df6bcf5bfdef865ec756b946145d1b685323f5744a96264c0116",
+    "runs/fie/index/vectors.npy": "d1cd2777dcdd14e99da4d8b06eb5ab04fefe1d518d7910e2e69f5ea01f8dff91",
+    "runs/fie-flat/index/index.json": "e3a1ae0d7adf01fa75bb3b46a8561cf04d13a1340807b626994be8aacb599fc8",
+    "runs/fie-flat/index/pages.json": "7dffc7f11f1237a7a5dc09cf3e579ebbad65a04afed06288f85c517e10dad5c1",
+    "runs/fie-flat/index/vectors.npy": "fbbefcf7a1b25185de1a872b5f94f52ffc1af138725ca3bfa0447d60fe1aeb02"
+  }
+}

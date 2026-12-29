@@ -1,0 +1,1981 @@
+{
+  "model": "intfloat/multilingual-e5-small",
+  "config": {
+    "method": "article",
+    "size": 100,
+    "overlap": 15,
+    "raw": false
+  },
+  "docs": [
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 1,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0001",
+      "start": 0,
+      "end": 166,
+      "text": "MINISTRY OF EDUCATION & TRAINING\nHO CHI MINH CITY UNIVERSITY OF\nTECHNOLOGY & EDUCATION\nUNDERGRADUATE PROGRAM\nMajor of\nINFORMATION TECHNOLOGY\nHo Chi Minh City, 04-2025"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 2,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0002",
+      "start": 0,
+      "end": 762,
+      "text": "THE MINISTRY OF EDUCATION & TRAINING SOCIALIST REPUBLIC OF VIETNAM\nHO CHI MINH CITY UNIVERSITY OF Independence - Freedom - Happiness\nTECHNOLOGY & EDUCATION\nUNDERGRADUATE PROGRAM\nEducation Program: INFORMATION TECHNOLOGY\nLevel: Undergraduate\nMajor: INFORMATION TECHNOLOGY\nType of Program: Full Time\n(Decision No……date….on………)\n1. Duration of Study: 4 years\n2. Student Enrollment: High-school Graduation\n3. Grading Scale, Curriculum and Graduation Requirements\nGrading Scale: 10\nCurriculum: Based on regulations of Decision No 43/2007/BGDDT\nGraduation Requirements:\nGeneral condition: Based on regulations of Decision No 43/2007/BGDDT\nCondition of specialty: None\n4. The objectives and Expected Learning Outcomes\nProgram Goals\nAfter completing this training course,"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 2,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0003",
+      "start": 656,
+      "end": 1474,
+      "text": "None\n4. The objectives and Expected Learning Outcomes\nProgram Goals\nAfter completing this training course, the students should be able to have basic scientific\nknowledge, fundamental knowledge, specialized knowledge of Information Technology major,\nanalysis capability, solve problem skills and solutions assessment, ability contribution, design,\noperation of automobile systems, communication skill teamwork, professional attitudes, meet\nthe development requirements of major and society. After graduation, the graduates can work in\ncompanies, factories, industrial manufactories or operation of automotive systems, ensure\nnational defense, security and international integration.\nProgram Objectives\nPO1. Applying foundational knowledge of social sciences, natural sciences, and information\ntechnology.\nPO2. Exploring"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 2,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0004",
+      "start": 1346,
+      "end": 1803,
+      "text": "Objectives\nPO1. Applying foundational knowledge of social sciences, natural sciences, and information\ntechnology.\nPO2. Exploring knowledge, problem-solving, system thinking, creative thinking, and\nprofessional skills in the field of Information Technology.\nPO3. Teamwork and Effective communication.\nPO4. Ability to generate ideas, design, implement, and operate IT systems, along with knowledge\nof leadership and business in engineering.\nProgram outcomes\n2"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 3,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0005",
+      "start": 0,
+      "end": 683,
+      "text": "No. Output Standards Competency\nLevel\n1 Ability to apply mathematical principles, algorithms, and scientific 3\nknowledge to determine solutions for IT problems.\n2 Ability to recognize professional responsibilities and make informed 4\njudgments in IT solutions based on legal and ethical foundations\n3 Ability to acquire and apply new knowledge, using appropriate learning 3\nstrategies\n4 Ability to work effectively in a team where members jointly lead, creating 3\na cooperative and inclusive environment, setting goals, planning tasks,\nand meeting objectives.\n5 Ability to communicate effectively with various audiences, and 4\ncommunicate in English\n6 Ability to design, install, and"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 3,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0006",
+      "start": 585,
+      "end": 1298,
+      "text": "effectively with various audiences, and 4\ncommunicate in English\n6 Ability to design, install, and evaluate solutions to meet specific 6\nrequirements in the IT field.\n7 Ability to apply suitable technologies to create IT solutions 6\nCompetency level scale\nCompetency level Short description\nRemember: Students remember/recognize/recall\n0.0 ≤ level\nBasic knowledge by actions such as defining, repeating, listing,\n≤ 1.0\nidentifying. . .\nUnderstanding: Students construct their own knowledge\n1.0 < level\nfrom documents and knowledge through actions such as\n≤ 2.0\nexplaining, classifying, illustrating, inferring...\nMeets\nrequirements\nApplication: Students perform/apply knowledge to create\n2.0 < level\nproducts such"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 3,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0007",
+      "start": 1171,
+      "end": 1571,
+      "text": "illustrating, inferring...\nMeets\nrequirements\nApplication: Students perform/apply knowledge to create\n2.0 < level\nproducts such as models, real objects, simulation products,\n≤ 3.0\nreports, ...\nAnalysis: Students analyze documents/knowledge into\n3.0 < level\ndetails/parts and point out their overall relationship by\nProficient\n≤ 4.0 actions such as analysis, classification, comparison,\nsynthesis...\n3"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 4,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0008",
+      "start": 0,
+      "end": 717,
+      "text": "Evaluation: Students can make judgments and predictions\nabout knowledge/information according to the standards,\n4.0 < level\ncriteria and measurement indicators that have been\n≤ 5.0\ndetermined by actions such as comments, criticism,\nsuggestions,\nCreativity: Students\n5.0 < level\ncreate/arrange/organize/design/generalize details/parts in\nExcellent\n≤ 6.0 different/new ways to create new\nstructures/models/products.\n5. Total program credits: 158 credits\n(Excluding Physical, National Defense, and IT Enterprise education)\n6. Allocation of credits\nName Credits\nTotal Compulsory Elective\nGeneral science (I) 57 53 4\nPolitical theory + Laws 14 14 0\nSocial sciences and humanities 4 0 4\nEnglish Language 8 8 0\nMathematics &"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 4,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0009",
+      "start": 642,
+      "end": 1237,
+      "text": "0\nSocial sciences and humanities 4 0 4\nEnglish Language 8 8 0\nMathematics & Natural sciences 21 21 0\nIntroduction to Information Technology 10 10 0\nProfessional knowledge 101 83 18\nBroad major foundation (group of related majors) 53 53 0\nProgram foundations 12 0 12\nSpecialized courses 24 18 6\nInformation Technology Enterprise 0 0 0\nInternship 2 2 0\nCapstone projects 10 10 0\nTotal 158 136 22\nPhysical and National Defense Education Non-accumulation\nNational Defence Education 1 1\nNational Defence Education 2 1\nNational Defence Education 3 1\nNational Defence Education 4 1\nPhysical Education 1"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 4,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0010",
+      "start": 1151,
+      "end": 1266,
+      "text": "2 1\nNational Defence Education 3 1\nNational Defence Education 4 1\nPhysical Education 1 1\nPhysical Education 2,3 2\n4"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 5,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0011",
+      "start": 0,
+      "end": 631,
+      "text": "7. Content of the program\nA. Compulsory courses\nA.1. General science courses (45 credits)\nNo. Course ID Course name Credit Notes\ns\n1 LLCT130105E Philosophy of Marxism and Leninism 3\n2 LLCT120205E Political Economics of Marxism and 2\nLeninism Political science\n3 LLCT220514E History of Vietnamese Communist Party 2\n4 LLCT120314E Ho Chi Minh’s Ideology 2\n5 LLCT120405E Scientific Socialism 2\n4 GELA236939E General Law 3\n7 MATH133101E Mathematical Statistics for Engineers 3\n8 MATH132401E Calculus 1 3\n9 MATH132501E Calculus 2 3\n10 MATH143001E Linear Algebra and Algebraic Structure 4\nMath &\n11 PHYS130902E Physics 1 3 Natural Science"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 5,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0012",
+      "start": 541,
+      "end": 1194,
+      "text": "Linear Algebra and Algebraic Structure 4\nMath &\n11 PHYS130902E Physics 1 3 Natural Science\n12 PHYS111202E Physics 1 - Laboratory 1\n13 EEEN231780E Basic Electronics 3\n14 PRBE214262E Practice Basic Electronics 1\n15 INIT130185E Introduction to Information Technology 3\n(2+1)\n16 INPR140285E Introduction to programming 4 Information\n(3+1) Technology\n17 3\nPRTE230385E Programming techniques\n(2+1)\n18 ACEN340535E Academic English 1 4\n19 ACEN340635E Academic English 2 4\n20 COEN140135E Communicative English 1 4 Không tích lũy\n21 COEN140235E Communicative English 2 4\n22 Non-\nPHED110130 Giáo dục thể chất 1 (Physical Education 1) 1\naccumulation\n23\nGiáo dục thể"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 5,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0013",
+      "start": 1110,
+      "end": 1557,
+      "text": "PHED110130 Giáo dục thể chất 1 (Physical Education 1) 1\naccumulation\n23\nGiáo dục thể chất 2,3 (Physical Education 2,3) 2 Choose 2\n24\nNon-\nFOOT112330 Bóng đá (Football) 1\naccumulation\nNon-\nVOLL112330 Bóng chuyền (Volleyball) 1\naccumulation\nNon-\nBASK112330 Bóng rổ (Basketball) 1\naccumulation\nNon-\nBADM112330 Cầu lông (Badminton) 1\naccumulation\nNon-\nTENN112330 Quần vợt (Tennis) 1\naccumulation\nNon-\nKARA112330 Không thủ đạo (Karate) 1\naccumulation\n5"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 6,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0014",
+      "start": 0,
+      "end": 663,
+      "text": "Non-\nCHES112330 Cờ vua (Chess) 1\naccumulation\nNon-\nCHIN112330 Cờ tướng (Chinese Chess) 1\naccumulation\nNon-\nYOGA112330 Yoga (Yoga) 1\naccumulation\nNon-\nPICK112330 Pickle ball 1\naccumulation\nNational Defense Education (4)\n25 Giáo dục quốc phòng 1 (National Defence Non-\nGDQP110131 1\nEducation 1) accumulation\n26 Giáo dục quốc phòng 2 (National Defence Non-\nGDQP110231 1\nEducation 2) accumulation\n27 Giáo dục quốc phòng (National Defence Non-\nGDQP110331 1\nEducation 3) accumulation\n28 Giáo dục quốc phòng 4 (National Defence Non-\nGDQP110431 1\nEducation 4) accumulation\nTotal 45\nA.2. Information Technology Courses\nA.2.1. Broad major foundation courses (53 credits)\nNo"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 6,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0015",
+      "start": 552,
+      "end": 1403,
+      "text": "accumulation\nTotal 45\nA.2. Information Technology Courses\nA.2.1. Broad major foundation courses (53 credits)\nNo Course ID Course name Credits Prerequisites\n1 DIGR240485E Discrete Mathematics and Graph Theory 4(3+1) INPR140285E\n2 DASA230179E Data Structures and Algorithms 3(2+1) PRTE230385E\n3 OOPR230279E Object-Oriented Programming 3(2+1) PRTE230385E\n4 WIPR230579E Windows Programming 3(2+1) OOPR230279E\n5 INPR130285E,\nINSE330380E Information Security 3(2+1)\nNEES330380E\n6 DASA230179E\nWEPR330479E Web Programming 3(2+1) DBSY240184E,\nOOPR230279E\n7 DBSY240184E,\nSOEN330679E Software Engineering 3(2+1)\nOOPR230279E\n8\nCAAL230180E Computer Architecture and Assembly Language 3(2+1) EEEN234162E\n9 CAAL230180E,\nOPSY330280E Operating Systems 3(2+1)\nPRTE230385E\n10 NEES330380E Networking Essentials 3(2+1)\n11 DBSY240184E Database Systems 4(3+1) DASA230179E\n12"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 6,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0016",
+      "start": 1279,
+      "end": 1751,
+      "text": "Systems 3(2+1)\nPRTE230385E\n10 NEES330380E Networking Essentials 3(2+1)\n11 DBSY240184E Database Systems 4(3+1) DASA230179E\n12 DBSY230184E,\nDBMS330284E Database Management Systems 3(2+1)\nWIPR230579E\n13 DIGR130485E,\nARIN330585E Artificial Intelligence 3(2+1)\nDASA230179E\n14 AIPR233280E AI Programming with Python 3(2+1) ARIN330585E\n15 INOT431780E Internet of Things 3(2+1)\n16 MALE431984E Machine Learning 3(2+1) AIPY233277E\n17 MOPR331279E Mobile Programming 3(2+1)\nTotal 53\n6"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 7,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0017",
+      "start": 0,
+      "end": 826,
+      "text": "A.2.2. Specialized courses (Students choose one among the following areas of concentration)\nNo Course ID Course name Credits Prerequisites\nSoftware Engineering (SE)\nINSE330380E,\n1 WESE331479E Web Security 3(2+1)\nWEPR330479E\n2 OOSD330879E Object-Oriented Software Design 3(2+1) OOPR230279E\nSOEN33067E,\n3 SOTE431079E Software Testing 3(2+1)\nDBSY230184E\nWEPR330479E,\n4 MTSE431179E Modern Technologies in Software Engineering 3(2+1)\nSOEN330679E\nINSE330380E,\n5 POSE461479E Project on Software Engineering 6\nWEPR330479E\nComputer network (CN)\nMATH143001E,\n1 NPRO430980E Network Programming 3(2+1)\nAIPY233277E\n2 ADNT330580E Advanced Networking Technology 3(2+1) NEES330380E\n3 CNDE430780E Computer Networks Design 3(2+1) ADNT330580E\n4 NSEC430880E Networks Security 3(2+1) NEES330380E\nProject on Computer Network & Network\n5 POCN461280E"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 7,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0018",
+      "start": 712,
+      "end": 1460,
+      "text": "ADNT330580E\n4 NSEC430880E Networks Security 3(2+1) NEES330380E\nProject on Computer Network & Network\n5 POCN461280E 6\nSecurity\nInformation system (IS)\nDBMS330284\n1 ISAD330384E Information Systems Analysis and Design 3(2+1)\nE\n2 DAMI330484E Data Mining 3(2+1) DBSY240184E\n3 BDES333877E Big Data Essentials 3(2+1) DBSY240184E\n4 DBSE431284E Database security 3(2+1) DBSY240184E\n5 POIS461184E Project on Information System 6\nArtificial Intelligence (AI)\n1 MAAI330985E Mathematics for Artificial Intelligence 3(2+1)\n2 INDS331085E 3(2+1)\nIntroduction to Data Science\n4 BDPR431385E Big Data Processing 3(2+1)\n5 DLEA432085E Deep Learning 3(2+1)\n6\nPOAI461485E Project on Artificial Intelligence 6\nTotal per each concentration\n18\nA.2.3. Internship & Graduation"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 7,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0019",
+      "start": 1349,
+      "end": 1641,
+      "text": "POAI461485E Project on Artificial Intelligence 6\nTotal per each concentration\n18\nA.2.3. Internship & Graduation (11 credits)\nNo Course ID Course name Credits\n1 SEMI310026E Information Technology Enterprise 0\n2 ITIN421085E Internship 2\n3 GRPR401979E Capstone project 10\nB – Elective courses:\n7"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 8,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0020",
+      "start": 0,
+      "end": 671,
+      "text": "B.1. General Knowledge Courses (4 credits)\nNo. Course ID Course Title Credits Note\n1 GEEC220105E General Economics 2\n2 IQMA220305E Introduction to Quality Management 2\nINMA220305\n3 Introduction to Management 2\nE\n4 INLO220405E Introduction to Logics 2\n5 LESK120190E Learning Skills 2\n6 SYTH220491E Systematic Thinking 2 Choose 2\ncourses\n7 PLSK120290E Planning Skill 2\n8 IVNC320905E Introduction to the Vietnamese Culture 2\n9 INSO321005E Introduction to Sociology 2\n10 ENPS220591E Engineering Psychology 2\n11 WOPS120390E Workplace Skills 2\n12 REME320690E Research Methodology 2\nB.2. Program foundation Courses (12 credits)\nNo Credit Prerequisites\nCourse ID Course Title\n. s"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 8,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0021",
+      "start": 576,
+      "end": 1365,
+      "text": "B.2. Program foundation Courses (12 credits)\nNo Credit Prerequisites\nCourse ID Course Title\n. s\n1 DIPR430685E Digital Image Processing 3(2+1) DASA230179E\n3(2+1) OPSY330280E\n2 ESYS431080E Embedded Systems\nMATH132501E\n3(2+1)\n3 FOIT331380E Information Theory\n,\nECOM430984 3(2+1) MATH132901E\n4 Electronic Commerce\nE NEES330380E\n3(2+1) DBSY240184E,\n5 CLCO332779E Cloud Computing\nOOPR230279E\n6 SPPR330885E Speech Processing 3(2+1) ARIN330585E\nB.3. Specialized Courses (6 credits)\nNo. Course ID Course Title Credits\nSoftware Engineering (SE)\n1. TOEN430979E Tools and Environments for Software SOEN330679E\n3(2+1)\nDevelopment\n2. SOPM431679E Software Project Management 3(2+1) SOEN330679E\n3. ADMP431879E Advanced Programming for Mobile MOPR331279E,\n3(2+1)\nDevices DBSY230184E\n4. ADPL331379E Advanced"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 8,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0022",
+      "start": 1236,
+      "end": 1532,
+      "text": "3(2+1) SOEN330679E\n3. ADMP431879E Advanced Programming for Mobile MOPR331279E,\n3(2+1)\nDevices DBSY230184E\n4. ADPL331379E Advanced Programming Language 3(2+1)\nComputer network (CN)\n1. DIFO432180E Digital Forensics 3(2+1) INSE330380E\n2. WISE432380E Wireless and Mobile Security 3(2+1) INSE330380E\n8"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 9,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0023",
+      "start": 0,
+      "end": 794,
+      "text": "3. BCAP433280E Blockchain and Applications 3(2+1) NEES330380E\n4. CLAD432480E Cloud Computing Administration 3(2+1) NEES330380E\nInformation system (IS)\n1. ADDB331784E Advanced Database 3(2+1) DBSY240184\n2. DAWH430784E Data Warehouse 3(2+1) DBMS330284\n3. INRE431084E Information Research 3(2+1) DBSY240184\n4. DAAN436277E Data analytics 3(2+1)\nArtificial Intelligence (AI)\n1. AIOT331185 Artificial Intelligence for IOT 3(2+1)\n2. PCOM331285 Parallel Computing 3(2+1)\n3. NLPR431585 Natural Language Processing 3(2+1)\n4. RELE431685 Reinforced Learning 3(2+1)\nC. Interdisciplinary courses\nNo Credit Prerequisites\nCourse ID Course Title\n. s\n1. DIGI330163E Digital Systems 3(2+1)\n2. DSIC330563E Digital Systems Design with HDLs 3(2+1)\n3. BIIM331863E Bio-Signal and Image Processing 3(2+1)\n4. BIME331965E"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 9,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0024",
+      "start": 686,
+      "end": 1463,
+      "text": "Digital Systems Design with HDLs 3(2+1)\n3. BIIM331863E Bio-Signal and Image Processing 3(2+1)\n4. BIME331965E Computer Aided Design 3(2+1)\n5. DSPR431264E Digital Signal Processing 3(2+1)\nD. Massive Open Online Courses\nAimed to leverage the students’ competency to quickly adapt themselves to higher education in\nadvanced countries, the following courses may be taken in place of aforementioned courses.\nEquival\nent\n# Course ID Course name Credits Equivalent MOOC\npercent\nage\nFundamentals of Digital Image and\nDigital Image Video Processing\n1. DIPR330685E 3 50\nProcessing https://www.coursera.org/learn/digital\nMachine https://www.coursera.org/learn/machin\n2. MALE431984E 3 50\nLearning e-learning\nObject-\nOriented https://www.coursera.org/learn/softwa\n3. OOSD330879 3 50\nSoftware"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 9,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0025",
+      "start": 1303,
+      "end": 1683,
+      "text": "https://www.coursera.org/learn/machin\n2. MALE431984E 3 50\nLearning e-learning\nObject-\nOriented https://www.coursera.org/learn/softwa\n3. OOSD330879 3 50\nSoftware re-design-development-life-cycle\nDesign\nSoftware https://www.coursera.org/learn/introdu\n4. SOTE431079E 3 50\nTesting ction-software-testing\nE. Supplementary courses (8 credits)\nNo. Course’s ID Course Name Credits Notes\n9"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 10,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0026",
+      "start": 0,
+      "end": 619,
+      "text": "1 ACEN340535E Academic English 1 4\n2 ACEN340635E Academic English 2 4\n3 COEN140135E Communicative English 1 4\nKhông\ntích lũy\n4 COEN140235E Communicative English 2 4\nF. Plan\nCourses not included in the teaching plan will be offered in semesters for students to plan their\nown study schedule\nNo. Course’s ID Course Name Credits Prerequisites\n1. GELA236939E General law 3 Term 2, Semester 01\nPhilosophy of Marxism and\nLLCT130105E 3 Bố trí HK1\n2.\nLeninism\nPolitical Economics of Marxism Học trước:\nLCT120205E 2\n3. and Leninism LLCT130105E\nHọc trước:\nLLCT120405E Scientific socialism 2\n4.\nLLCT130105E\nHọc trước:\nLLCT120314 E"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 10,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0027",
+      "start": 510,
+      "end": 1126,
+      "text": "and Leninism LLCT130105E\nHọc trước:\nLLCT120405E Scientific socialism 2\n4.\nLLCT130105E\nHọc trước:\nLLCT120314 E Hồ Chí Minh’ ideology 2\n5.\nLLCT130105E\nHọc trước:\nLLCT130105E,\nLLCT220514 E History of Vietnamese\n2\n6. LLCT120205E,\nCommunist Party\nLLCT120405E,\nLLCT120314E\n7. PHED110613 Giáo dục thể chất 2 1\n8. PHED130715 Giáo dục thể chất 3 3\n1st Semester\nNo. Course ID Course Title Credits Pre-req Term\n1 GELA236939E General law 3 1\n2 MATH132401E Calculus 1 3 2\n3 ACEN340535E Academic English 1 4 1\n4 ACEN340635E Academic English 2 4 1\nIntroduction to Information\n5 INIT130185E 3 1\nTechnology\n6 INPR140285E Introduction"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 10,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0028",
+      "start": 1029,
+      "end": 1340,
+      "text": "English 2 4 1\nIntroduction to Information\n5 INIT130185E 3 1\nTechnology\n6 INPR140285E Introduction to Programming 4 2\n7 PHED110130E Physical Education 1 0(1)\nTotal 21\n2nd Semester\nNo. Course ID Course Title Credits Pre-req Term\nPhilosophy of Marxism and\n1 LLCT130105E 3 1\nLeninism\n2 MATH132501E Calculus 2 3 2\n10"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 11,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0029",
+      "start": 0,
+      "end": 591,
+      "text": "Linear Algebra and Algebraic\n3 MATH143001E 4 2\nStructure\nKinh tế chính trị of Marxism-\n4 LLCT120205E 2 2\nLeninism\nSocial Sciences and\n5 2 2\nHumanities Elective 1\n6 PRTE230385E Programming techniques 3 1\n7 PHYS130902E Physics 1 3 1\n8 Physical Education 2 0(1)\nTotal 20\n3rd Semester\nNo\nCourse ID Course Title Credits Prerequisites Term\n.\n1 LLCT120405E Scientific socialism 2\n1\nDiscrete Mathematics & Graphs\n2 DIGR240485E 4\nTheory 1\nDASA230179\n3 Data Structure and Algorithm 4\nE 2\n4 OOPR230279E Object-Oriented Programming 3\n1\n5 EEEN231780E Basic Electronics 3\n1\n6 DBSY240184E Database System 4"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 11,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0030",
+      "start": 492,
+      "end": 1055,
+      "text": "Object-Oriented Programming 3\n1\n5 EEEN231780E Basic Electronics 3\n1\n6 DBSY240184E Database System 4\n2\n7 PHYS111202E Physics 1 - Laboratory 1\n2\nSocial Sciences and Humanities\n8 2\nElective 2 2\n9 Physical Education 3 0(3)\nTotal 22\n4th Semester\nNo\nCourse ID Course Title Credits Prerequisites Term\n.\n1 DBMS330284E Database Management System 3 2\n2 WIPR230579E Windows Programming 3 1\n3 OPSY330280E Operating System 3 1\nComputer Architecture and\n4 CAAL230180E 3\nAssembly Language\n1\n5 NEES330380E Networking Essentials 3\n2\n6 PRBE214262E Practice Basic Electronics 1 2\n11"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 12,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0031",
+      "start": 0,
+      "end": 552,
+      "text": "MATH132901 Mathematical Statistics for\n7 3\nE Engineers 2\nHistory of Vietnamese\n8 LLCT220514E 2 1\nCommunist Party\n9 LLCT120314E Ho Chi Minh’s Ideology 2 2\nTotal 23\n5th Semester\nNo\nCourse ID Course Title Credits Prerequisites Term\n.\n1 INOT431780E Internet of Things 3 1\nWEPR330479\n2 Web Programming 3 1\nE\n3 ARIN330585E Artificial Intelligence 3 2\n4 INSE330380E Information Security 3 2\n5 AIPR233280E AI Programming with Python 3 1\n6 SOEN330679E Software Engineering 3 2\n7 IT Core elective 1 3 1\n8 IT Core elective 2 3 2\nTotal 24\n6th Semester\nNo\nCourse ID"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 12,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0032",
+      "start": 491,
+      "end": 1115,
+      "text": "1\n8 IT Core elective 2 3 2\nTotal 24\n6th Semester\nNo\nCourse ID Course Title Credits Prerequisite\n.\n1 IT Core Elective 3 3\n1\n2 IT Core Elective 4 3\n2\n3 MALE431984E Machine Learning 3\n2\n4 MOPR331279E Mobile Programming 3\nDBSY230184E 1\nSoftware Engineering Concentration\nOOSD330879E\n6 Object-Oriented Software Design 3 1\nNTSE431179E New Technologies in Software\n7 3\nEngineering 2\nSOTE431079E\n8 Software Testing 3\n2\nNetworking and Network Security Concentration\nNPRO430980 INSE330380E\n6 Network Programming 3\nE DASA230179E 1\nAdvanced Networking\n7 ADNT330580E 3 NEES330380E\nTechnology 1\nNEES330380E,\n8 CNDE430780E Network Design 3"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 12,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0033",
+      "start": 1009,
+      "end": 1132,
+      "text": "1\nAdvanced Networking\n7 ADNT330580E 3 NEES330380E\nTechnology 1\nNEES330380E,\n8 CNDE430780E Network Design 3\nINSE330380E 2\n12"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 13,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0034",
+      "start": 0,
+      "end": 640,
+      "text": "Information System Concentration\nInformation System Analysis and\n6 ISAD330384E 3\nDesign 1\n7 BDES333877E Big Data Essentials 3\n2\n8 DAMI330484E Data Mining 3\n2\nArtificial Intelligence Concentration\nMathematics for Artificial\n6 MAAI330985E 3\nIntelligence 1\n7 INDS331085E Introduction to Data Science 3\n2\n8 BDPR431385E Big Data Processing 3\n2\nTotal 21\n7th Semester\nN\nCourse ID Course Title Credits Prerequisite\no.\nSEMI310026 Information Technology\n1 0 1,2\nE Enterprise\n2 ITIN421085E Internship 2\n1,2\nSpecialized elective course 1\n3 3\n(choose from B.3)\n1\nSpecialized elective course 2\n4 3\n(choose from B.3) 1\nSoftware Engineering Concentration\n5"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 13,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0035",
+      "start": 548,
+      "end": 1059,
+      "text": "1\nSpecialized elective course 2\n4 3\n(choose from B.3) 1\nSoftware Engineering Concentration\n5 POSE431479E Project on Software Engineering 6\n1(15w)\nNetworking and Network Security Concentration\nProject on Networking & Network\n5 POCN431280E 6\nSecurity 1(15w)\nInformation System Concentration\n5 POIS431184E Project on Information System 6 1(15w)\nArtificial Intelligence Concentration\n5 POAI451485E Project on Artificial Intelligence\n6 1(15w)\nTotal\n14\n8th Semester\nNo\nCourse ID Course Title Credits Prerequisite\n.\n13"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 14,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0036",
+      "start": 0,
+      "end": 688,
+      "text": "Software Engineering Concentration\n1 WESE331479E Web security 3 1\nNetworking and Network Security Concentration\n1 NSEC430880E Network Security\n3 1\nInformation System Concentration\n1 DBSE431284E Database Security\n3 1\nArtificial Intelligence Concentration\nDLEA432085\n1\nE Deep Learning 3 1\n2 Capstone Project\nGRPR401979E 10 1(15T)\nTotal\n13\nE. Massive Open Online Courses\nAimed to leverage the students’ competency to quickly adapt themselves to higher education in\nadvanced countries, the following courses may be taken in place of courses.\nEquivalent\n# Course ID Course name Credits Equivalent MOOC\npercentage\nFundamentals of Digital Image\nand Video Processing\nDigital Image\n1. DIPR330685 3"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 14,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0037",
+      "start": 581,
+      "end": 1395,
+      "text": "Equivalent MOOC\npercentage\nFundamentals of Digital Image\nand Video Processing\nDigital Image\n1. DIPR330685 3 https://www.coursera.org/learn/di 100\nProcessing\ngital\nMachine https://www.coursera.org/learn/m\n2. MALE431984 3 50\nLearning achine-learning\nhttps://www.coursera.org/learn/bi\nBig Data\n3. BDES233877 3 g-data-essentials 100\nEssentials\n9. Course descriptions and credits\nMATHS, PHYSICS AND CHEMISTRY COURSES\n1. Calculus 1\nCredits: 3 (3/0/6)\nCourse description :\nThis course provides the basic principles of limits, continuity, differential calculus and integral\ncalculus of single variable algebraic and transcendental functions and applications of the\nderivative, differentials, indefinite integrals, definite integrals.\n2. Calculus 2\nCredits: 3 (3/0/6)\nPrerequisite courses: Calculus 1\nCourse description:\n14"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 15,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0038",
+      "start": 0,
+      "end": 730,
+      "text": "Calculus 2 provides the basic knowledge of the integration of functions of a variable, of infinite\nseries, of power series, and of vectors in the plane and in space.\n3. Mathematical Statistics for Engineers\nCredits: 3 (3/0/6)\nPrerequisite courses: Calculus 2 or Mathematical Economics1\nCourse description:\nThis course is designed to cover topics from mathematical statistics that are of interest to students\nfrom engineering and/or the sciences. Topics should include descriptive statistics, elementary\nprobability, random variables and distributions, mean variance, parameter estimation, hypothesis\ntesting and time permitting- correlation, regression and analysis of variance.\n4. Linear algebra and Algebraic structures\nCredits:"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 15,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0039",
+      "start": 612,
+      "end": 1302,
+      "text": "time permitting- correlation, regression and analysis of variance.\n4. Linear algebra and Algebraic structures\nCredits: 4 (4/0/8)\nCourse description:\nThe purpose of the course is to develop a basic understanding of linear algebra, some basic\nalgebraic structures and their relationship with cryptology. In this course, the students will learn\nhow to work with vector spaces, manipulate matrices, solve systems of linear equations, encode\nand decode messages. In particular, the students should learn to recognize vector spaces, and\ncompute their bases, express a linear transformation as a matrix, perform basic matrix\nmanipulations, compute the determinant of a matrix, use the Gram-Schmidt"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 15,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0040",
+      "start": 1199,
+      "end": 1919,
+      "text": "a matrix, perform basic matrix\nmanipulations, compute the determinant of a matrix, use the Gram-Schmidt process, compute\neigenvalues and eigenvectors and diagonalize (orthogonally) a (symmetric) matrix, classify\nquadratic forms, use some algebraic crypto-systems to encode and decode messages, …\n5. Physics 1\nCredits: 3(3/0/6)\nPrerequisites: None\nCourse Description:\nThis course provides students with fundamental physics including classical mechanics, fluid\nmechanics, mechanical oscillations and waves, and thermodynamics. Besides that, the course\nwill also help students to understand how to build mathematical models based on experimental\nresults and know how to analyze, to write, to present as well as to develop a"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 15,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0041",
+      "start": 1850,
+      "end": 2318,
+      "text": "and know how to analyze, to write, to present as well as to develop a specific model based\non the recorded data. The content of the course consists of chapters from 1 to 22 in the book\n“Physics for Scientists and Engineers with Modern Physics”, 9th edition of R.A. Serway and\nJ.W. Jewett.\n6. Physics - Laboratory 1\nCredits: 1(0/1/6)\nPrerequisite: Physics 1\nCourse Description:\nThis course provides students with 9 physical experiments related to kinetics, dynamics,\n15"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 16,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0042",
+      "start": 0,
+      "end": 723,
+      "text": "rotational motion and thermodynamics as a basic knowledge for approaching major college\nsubjects of science, engineering and technology. The course helps students verify the laws of\nphysics, gain a deeper understanding of what they learned in Physics 1. The module also trains\nstudents skills to observe, conducting experiments, measure, analyze, and process the collected\ndata.\nGENERAL KNOWLEDGE ELECTIVES COURSES\n01. Engineering Psychology\nCredits: 2(2/0/4)\nPrerequisites: None\nCourse Description:\nIn order to create the interaction between technology and people, students of technology majors\nneed to understand the basic psychological characteristics of humans. This course will provide\nstudents with knowledge of human"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 16,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0043",
+      "start": 615,
+      "end": 1370,
+      "text": "the basic psychological characteristics of humans. This course will provide\nstudents with knowledge of human psychology and the application of this knowledge into the\ndesign of engineering systems that are suitable for humans.\nTextbook:\n02. System Thinking\nCredits: 2(2/0/4)\nPrerequisites: None\nCourse Description:\nThis course provides students with basic knowledge about systems, systematic methodologies,\nand creative thinking methods while forming in students the ability to reason and solve problems\nsystematically, logically, and creatively.\nTextbook:\n03. Planning Skills\nCredits: 2(2/0/4)\nPrerequisites: None\nCourse Description:\nThis course provides learners with basic knowledge about planning methods and develops\nstudents’ thinking skills and the"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 16,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0044",
+      "start": 1262,
+      "end": 1727,
+      "text": "provides learners with basic knowledge about planning methods and develops\nstudents’ thinking skills and the ability to find solutions suitable to conditions and circumstances.\nThis enables learners to develop their study skills, short-term and long-term personal and\nprofessional plans and teaches them how to be effective. In addition, students will learn time\nmanagement skills and effective work arrangements.\nTextbook:\n04. Workplace Skills\nCredits: 2(2/0/4)\n16"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 17,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0045",
+      "start": 0,
+      "end": 700,
+      "text": "Prerequisites: None\nCourse Description:\nThis course aims to provide students with basic working skills in a technical environment,\nespecially those needed for working in a multicultural, modern environment with rapid\ntechnological change.\nTextbook:\n05. Research Methods\nCredits: 2(2/0/4)\nPrerequisites: None\nCourse Description:\nThis course covers the content of concepts, processes, and structures regarding research methods.\nThe students will go through the selection of research topics, prepare an outline and apply it,\ncollect and process information while conducting scientific research. By the end of the course,\nstudents will be able to sign up for research projects at the university level, as"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 17,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0046",
+      "start": 618,
+      "end": 1247,
+      "text": "students will be able to sign up for research projects at the university level, as well as to conduct\ngraduate these or graduation projects scientifically and successfully.\nACADEMIC ENGLISH COURSES\n01. Academic English 1\nPrerequisites — Classes or Knowledge required for this Course:\nStudents’ English level must be Low-B2 (CEFR)\nCourse Description:\nThis course is designed for full-time students. It is a 45-class contact hour course focusing on\nReading and Writing skills which is expected to bring students from Low-B2 to Mid-B2 (CEFR).\nIt is the first of the four courses of Academic English for the students who are studying"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 17,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0047",
+      "start": 1164,
+      "end": 1836,
+      "text": "the first of the four courses of Academic English for the students who are studying academic\nprograms in English medium.\nTextbooks:\nBrook-hart, G. & Jakeman, V. (2012). Complete IELTS, bands 4-5. Student’s book. Cambridge\nUniversity Express.\nCarter, S. (2012) IELTS Introduction Study Skills, Macmillan. Macmillan Education.\n02. Academic English 2\nPrerequisites — Classes or Knowledge required for this Course:\nStudents’ English level must be Low-B2 (CEFR)\nCourse Description:\nThis course is designed for full-time students. It is a 45-class contact hour course focusing on\nListening and Speaking skills which is expected to bring students from Low-B2 to Mid-B2\n(CEFR). It"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 17,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0048",
+      "start": 1748,
+      "end": 1964,
+      "text": "and Speaking skills which is expected to bring students from Low-B2 to Mid-B2\n(CEFR). It is the second of the four courses of Academic English for the students who are\nstudying academic programs in English medium.\n17"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 18,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0049",
+      "start": 0,
+      "end": 655,
+      "text": "Textbooks:\nBrook-hart, G. & Jakeman, V. (2012). Complete IELTS, bands 4-5. Student’s book. Cambridge\nUniversity Express.\nCarter, S. (2012) IELTS Introduction Study Skills, Macmillan. Macmillan Education.\n03. Academic English 3\nPrerequisites — Classes or Knowledge required for this Course:\nStudents’ English level must be Mid-B2 (CEFR)\nCourse Description:\nThis course is designed for full-time students of the Faculty of High-Quality Training. It is a 45-\nclass contact hour course focusing on four macro skills which is expected to bring students from\nMid-B2 to High-B2 (CEFR). It is the third of the four courses of Academic English for the\nstudents who"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 18,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0050",
+      "start": 579,
+      "end": 1244,
+      "text": "It is the third of the four courses of Academic English for the\nstudents who are studying academic programs in English medium.\nTextbooks:\nBrook-hart, G. & Jakeman, V. (2013). Complete IELTS, bands 5-6.5 (Student’s book).\nCambridge University Express.\nBrook-hart, G. & Jakeman, V. (2013). Complete IELTS, bands 5-6.5 (Workbook). Cambridge\nUniversity Express.\n04. Academic English 4\nPrerequisites — Classes or Knowledge required for this Course:\nStudents’ English level must be Low-C1 (CEFR)\nCourse Description:\nThis course is designed for full-time students. It is a 45-class contact hour course focusing on\nfour macro skills which is expected to bring students from"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 18,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0051",
+      "start": 1154,
+      "end": 1840,
+      "text": "contact hour course focusing on\nfour macro skills which is expected to bring students from High-B2 to Low-C1 (CEFR). It is the\nlast of the four courses of Academic English for the students who are studying academic\nprograms in English medium. The course lasts 15 weeks.\nTextbooks:\nBrook-hart, G. & Jakeman, V. (2013). Complete IELTS, bands 6.5-7 (Student’s book).\nCambridge University Express.\nBrook-hart, G. & Jakeman, V. (2013). Complete IELTS, bands 6.5-7 (Workbook). Cambridge\nUniversity Express.\nIntroduction to Information Technology Credits: 3\nPrerequisites: None\nCourse Description:\nThis course provides students with a broad range of introductory IT concepts; General knowledge"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 18,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0052",
+      "start": 1732,
+      "end": 2079,
+      "text": "Description:\nThis course provides students with a broad range of introductory IT concepts; General knowledge\nof contemporary information technology and job skills required to enter the IT market, especially\nsoft skills. An introduction Computational Thinking and AI Python for Beginers are also\nincluded.\nTextbooks:\nThis course has no textbook.\n18"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 19,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0053",
+      "start": 0,
+      "end": 822,
+      "text": "References:\n1) Dawson, Michael. Python Programming for the Absolute Beginner. 3rd ed., Course\nTechnology, 2010.\n2) ITL ESL. Introduction to Information Technology. Pearson Education India, 2013.\n3) http://www.cs4fn.org/computationalthinking/\n4) https://deeplearning.ai\nINFORMATION TECHNOLOGY COURSES\nIntroduction to Programming Credits: 4\nPrerequisites: None\nCourse Description:\nThis course provides students with basic programming concepts using C/C++ programming\nlanguage, knowledge of data presentation in computing, numeric systems, and methods to solve\na programming problem. Moreover, this course presents computational thinking, programming\nstyles, approaches to problem-solving and instructions to create console applications using the\nstandard I/O routines in C/C++ with MS Visual Studio.\nTextbooks:\n1) Kernighan,"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 19,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0054",
+      "start": 721,
+      "end": 1382,
+      "text": "applications using the\nstandard I/O routines in C/C++ with MS Visual Studio.\nTextbooks:\n1) Kernighan, Brian W., and Dennis M. Ritchie. The C Programming Language. Prentice Hall\nInternational Editions, 1997.\n2) King, K. N. C Programming: A Modern Approach. 2nd ed., W.W. Norton, 2008.\nReferences:\n1) Prinz, Peter, and Ulla Kirch-Prinz. A Complete Guide to Programming in C++. Jones and\nBartlett Publishers, 2002.\n2) Raman, Rajar. Fundamentals of Computers. Prentice Hall, 2002.\n3) Shaw, Zed A. Learn C The Hard Way. Addison-Wesley, 2016.\nProgramming Techniques Credits: 3\nPrerequisites: None\nCourse Description:\nThis is an intermediate course with an emphasis on"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 19,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0055",
+      "start": 1281,
+      "end": 1982,
+      "text": "Credits: 3\nPrerequisites: None\nCourse Description:\nThis is an intermediate course with an emphasis on specialized knowledge in the design and\nanalysis of efficient algorithms. Students are exposed to various algorithm design paradigms.\nThe module serves two purposes: to improve students’ ability to design algorithms in different\nareas and to prepare students for the study of more advanced algorithms. The module covers\nlower and upper bounds, recurrences, basic algorithm paradigms such as prune-and-search,\ndynamic programming, recursion, big-numbers, divide and conquer, greedy algorithms and some\nselected advanced topics.\nTextbooks:\n1) Knuth, Donald E. The Art of Computer Programming – Vol. 2."
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 19,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0056",
+      "start": 1893,
+      "end": 2447,
+      "text": "advanced topics.\nTextbooks:\n1) Knuth, Donald E. The Art of Computer Programming – Vol. 2. 3rd ed., Addison Wesley,\n1997.\nReferences:\n1) Cormen, Thomas H., et al. Introduction to Algorithms. 3rd ed., MIT Press, 2009.\n2) Kernighan, Brian W., and Dennis M. Ritchie. The C Programming Language. Prentice Hall\nInternational Editions, 1997.\n3) Lê Minh Hoàng. Algorithms and Programming. University of Pedagogy, Hanoi, 2006.\n4) Skiena, Steven S., and Miguel A. Revilla. Programming Challenges. Springer, 2003.\nDiscrete Mathematics and Graph Theory Credits: 4\n19"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 20,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0057",
+      "start": 0,
+      "end": 779,
+      "text": "Prerequisites: None\nCourse Description:\nThe discrete mathematics part of the course provides students with basic knowledge of sets,\npropositional logic, predicates and quantifiers, rules of inference, equivalence relations, partial\norderings, Boolean functions, representing Boolean functions, logic gates, and minimization of\ncircuits. The graph theory part of the course provides students with basic knowledge of graphs\nand graph models, graph terminologies, representing graphs, graph isomorphism, connectivity,\nEuler and Hamilton paths, shortest-path problems, introduction to trees, tree traversal, spanning\ntrees and minimum spanning trees.\nTextbooks:\n1) Rosen, Kenneth H. Discrete Mathematics and Its Applications. 7th ed., McGraw-Hill\nCompanies, Inc, 2012.\nReferences:\n1)"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 20,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0058",
+      "start": 668,
+      "end": 1388,
+      "text": "Kenneth H. Discrete Mathematics and Its Applications. 7th ed., McGraw-Hill\nCompanies, Inc, 2012.\nReferences:\n1) Dang Truong Son, et al. Discrete Mathematics and Graph Theory. Vietnam National\nUniversity, Ho Chi Minh City Publishing Company, 2016.\n2) Nguyen Huu Anh. Discrete Mathematics. Vietnam National University, Ho Chi Minh City\nPublishing Company, 2003.\n3) Seymour L., and Marc L. Discrete Mathematics. McGraw-Hill Companies, Inc, 2007\n4) Tran Ngoc Danh. Advanced Discrete Mathematics. Vietnam National University, Ho Chi\nMinh City Publishing Company, 2004.\nArtificial Intelligence Credits: 3\nPrerequisites: None\nCourse Description:\nThis course aims to provide students with knowledge of AI applications; knowledge"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 20,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0059",
+      "start": 1282,
+      "end": 2092,
+      "text": "None\nCourse Description:\nThis course aims to provide students with knowledge of AI applications; knowledge on search\nmethods for solving problems (blind, experience, optimization, competition); knowledge of\nrepresentation and argument, semantic network, expert system, machine learning; knowledge\nand skills relating to developing smart applications.\nReferences:\nhttp://library.thinkquest.org/2705/\nData Structures and Algorithms Credits: 3\nPrerequisites: Introduction to programming, Programming Techniques\nCourse Description:\nThis course provides students with specialized knowledge in data structures and algorithms used\nfor developing computer programs. Students are able to analyse and describe algorithms using\npseudocodes as well as develop the algorithms on a computer using C/C++ programming\nlanguage."
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 20,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0060",
+      "start": 1993,
+      "end": 2593,
+      "text": "using\npseudocodes as well as develop the algorithms on a computer using C/C++ programming\nlanguage. Furthermore, this course also provides students with the ability to apply data structures\nand algorithms to solve real-world problems. Besides, students can work in groups and develop\ntheir presentation skills through seminars.\nTextbooks:\n1) Kruse, R. L. Data structures and Program Design in C++. Prentice-Hall Inc., 1999.\nReferences:\n1) Lê Văn Vinh. Giáo Trình Cấu Trúc Dữ Liệu Và Giải Thuật. NXB Đại Học Quốc Gia TP. Hồ\nChí Minh, 2013.\n2) Nguyễn Hồng Chương. Cấu Trúc Dữ Liệu – Ứng Dụng Và Cài Đặt"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 20,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0061",
+      "start": 2526,
+      "end": 2722,
+      "text": "2013.\n2) Nguyễn Hồng Chương. Cấu Trúc Dữ Liệu – Ứng Dụng Và Cài Đặt Bằng C. NXB TP HCM,\n2005.\n3) Trần Hạnh Nhi. Nhập Môn Cấu Trúc Dữ Liệu Và Giải Thuật. Đại Học Khoa Học Tự Nhiên\nTP. HCM, 2000.\n20"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 21,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0062",
+      "start": 0,
+      "end": 639,
+      "text": "Object-Oriented Programming Credits: 3\nPrerequisites: Introduction to programming\nCourse Description:\nObject-oriented programming (OOP) is a programming paradigm based on the concept of\n\"objects\", which may contain data, in the form of fields, often known as attributes; and code, in\nthe form of procedures, often known as methods. A feature of objects is that an object's\nprocedures can access and often modify the data fields of the object with which they are\nassociated (objects have a notion of \"this\" or \"self\"). In OOP, computer programs are designed\nby making them out of objects that interact with one another.\nThis course provides"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 21,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0063",
+      "start": 548,
+      "end": 1288,
+      "text": "designed\nby making them out of objects that interact with one another.\nThis course provides students with specialized knowledge in OOP used for developing\napplication programs. Students are able to write and run programs using C++/C#/Java/Python\nprogramming language or JavaScript. Furthermore, this course also provides students with the\nability to apply OOP to solve real-world problems. Besides, students can develop their teamwork\nand presentation skills through seminars.\nTextbook:\n1) Harwani, B. M. Learning Object-Oriented Programming in C# 5.0. Cengage Learning PTR,\n2015.\nReferences:\n1) Chiarelli, Andrea. Mastering JavaScript Object-Oriented Programming. 2nd ed., Packt\nPublishing Limited, 2016.\n2) Lafore, Robert. Object-Oriented"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 21,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0064",
+      "start": 1155,
+      "end": 1964,
+      "text": "Andrea. Mastering JavaScript Object-Oriented Programming. 2nd ed., Packt\nPublishing Limited, 2016.\n2) Lafore, Robert. Object-Oriented Programming in C++. 4th ed., SAMS Publishing, 2002.\n3) Phillips, Dusty. Python 3 Object-Oriented Programming. 1st ed., Packt Publishing Limited,\n2015.\n4) Skrien, Dale. Object-Oriented Design Using Java. 1st ed., McGraw-Hill Companies Inc.,\n2009.\nInformation Security Credits: 3\nPrerequisites: None\nCourse Description:\nThis course provides students with consideration of security problems in computing. Topics\ninclude: (1) Foundations: security mindset, essential concepts (Policy, CIA, etc.); (2) Software\nand OS security: vulnerabilities and protections, malware analysis; (3) Practical cryptography:\nencryption, authentication, hashing, symmetric and asymmetric crypto; (4)"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 21,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0065",
+      "start": 1828,
+      "end": 2556,
+      "text": "and protections, malware analysis; (3) Practical cryptography:\nencryption, authentication, hashing, symmetric and asymmetric crypto; (4) Networks: protocols,\nattacks and countermeasures.\nMain textbook:\n1) William Stallings and Lawrie Brown (2014), Computer Security, Principles and Practice,\nThird Edition ISBN-10: 0-133-77392-2\n2) Wenliang Du (2017), Computer security a hands-on approach, ISBN-10: 154836794X\nReferences:\n1) Mark Stamp (2011), Information Security, Principle and Practices, 2nd Edition, Wiley Inc.\nPublication\n2) W. Stallings (2011), Cryptography and Network Security - Principles and Practices, 5th\nEdition, Pearson.\n3) Matt Bishop (2004), Introduction to Computer Security, Prentice Hall, ISBN 0-321247442\n21"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 22,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0066",
+      "start": 0,
+      "end": 667,
+      "text": "Web Programming Credits: 3\nPrerequisites: Introduction to programming\nCourse Description:\nThis course provides students with fundamental knowledge used to develop web applications\nbased on Servlet and JSP technology. The main contents include (1) Servlet; (2) JSP and JSTL\n(JSP Standard Tag Library - a collection of useful JSP tags that encapsulate core functionality\ncommon to many JSP applications); (3) JDBC; (4) some front-end technologies such as\nJavaScript and JQuery.\nTextbooks:\n1) Hall, Marty, and Larry Brown. Core Servlets & JSP. 2nd ed., Prentice Hall, 2003.\nReferences:\n1) Basham, Bryan, Kathy Sierra, and Bert Bates. Headfirst Servlets and JSP. 2nd ed.,"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 22,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0067",
+      "start": 571,
+      "end": 1297,
+      "text": "References:\n1) Basham, Bryan, Kathy Sierra, and Bert Bates. Headfirst Servlets and JSP. 2nd ed., O'Reilly\nMedia, 2008.\n2) Murach, Joel, and Michael Urban. Murach's Java Servlets and JSP. 3rd ed., Murach, 2014.\nWindows Programming Credits: 3\nPrerequisites: Introduction to programming, OOP, DBMS\nCourse Description:\nThis course provides students with specialized knowledge and methods in programming on\nWindows systems. Students are also provided with the fundamentals of ADO.NET to work with\ndifferent database management systems. Furthermore, students are able to develop different\napplications using .NET technologies, including windows form controls, graphics controls,\nLINQ to SQL, Entity framework, Microsoft report. This"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 22,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0068",
+      "start": 1178,
+      "end": 1901,
+      "text": "technologies, including windows form controls, graphics controls,\nLINQ to SQL, Entity framework, Microsoft report. This course also provides students with the\nability to apply .NET technologies to solve real-world problems. Besides, students can work in\ngroups and develop their presentation skills through seminars.\nTextbooks:\n1) Brown, Erik. Windows Form Programming with C Sharp. Manning, 2002.\n2) Sells, Chris. Windows Form Programming in C Sharp. Addison-Wesley Professional, 2003.\n3) Troelsen, Andrew. C# 5.0 and the .NET 4.5 Framework. Apress, 2012.\nAI programming with python Credits: 3\nPrerequisites: Introduction to programming, OOP\nCourse Description:\nThis course teaches foundational AI programming with Python,"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 22,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0069",
+      "start": 1773,
+      "end": 2573,
+      "text": "Prerequisites: Introduction to programming, OOP\nCourse Description:\nThis course teaches foundational AI programming with Python, covering model structures, key\nmath concepts, and image classification models. The curriculum includes Python, NumPy,\nPandas, Matplotlib, linear algebra, calculus, transformer networks with PyTorch, LLM\ninference, AI agents, and MCP.\nTextbooks:\n1) Python Machine Learning: Machine Learning and Deep Learning with Python, scikit-learn,\nand TensorFlow 2, Packt Publishing; 3rd edition (December 12, 2019), ISBN-13:978-\n1789955750.\n2) Building LLMs for Production: Enhancing LLM Abilities and Reliability with Prompting,\nFine-Tuning, and RAG, independently published (May 21, 2024), ISBN-13: 979-\n8324731472\nSoftware Engineering Credits: 3\nPrerequisites:\nCourse Description:"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 22,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0070",
+      "start": 2442,
+      "end": 2666,
+      "text": "independently published (May 21, 2024), ISBN-13: 979-\n8324731472\nSoftware Engineering Credits: 3\nPrerequisites:\nCourse Description:\nThis course aims to provide knowledge and skills related to software engineering, such as\n22"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 23,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0071",
+      "start": 0,
+      "end": 781,
+      "text": "receiving requests, modelling the requirement, analysing the requirements, designing the\nrequirements, building software and testing software.\nTextbooks:\n1) Roger S. Pressman. Software Engineering. Education Publisher, 2001.\nReferences:\n1) Brooks, Frederick P. The Mythical Man-Month: Essays on Software Engineering. 20th\nAnniversary Edition, Addison-Wesley, 1995.\n2) Dương Anh Đức. Object-Oriented Analysis and Design with UML. Statistical Publisher,\n2002.\n3) Larman, Craig. Applying UML and Pattern. Prentice Hall, 1998.\n4) Nguyễn Minh Đạo. Education Publisher. FIT - HCMUTE, 2004.\n5) Pressman, Roger S. Software Engineering: A Practitioner's Approach. 4th ed., McGraw-Hill,\n1997.\n6) Sommerville, Ian. Software Engineering. 9th ed., Addison-Wesley, 2011.\nObject-Oriented Software"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 23,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0072",
+      "start": 655,
+      "end": 1371,
+      "text": "4th ed., McGraw-Hill,\n1997.\n6) Sommerville, Ian. Software Engineering. 9th ed., Addison-Wesley, 2011.\nObject-Oriented Software Design Credits: 3\nPrerequisites: OOP\nCourse Description:\nThis course provides students with fundamental knowledge about software analysis and design\nusing object-oriented techniques, Unified Modelling Language (UML) and UML tools, as well\nas design patterns and their applications in software development. By the end of the course,\nstudents will be equipped with analysis and design skills, such as the ability to use UML tools to\ncreate software design components and the ability to apply appropriate design patterns in various\nsituations to improve software resilience and extensibility."
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 23,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0073",
+      "start": 1255,
+      "end": 1967,
+      "text": "ability to apply appropriate design patterns in various\nsituations to improve software resilience and extensibility. Moreover, soft skills such as\nteamwork and public presentation are also developed during the course.\nTextbooks:\n1) Gamma, E., et al. Design Patterns - Elements of Reusable Object-Oriented Software.\nAddison-Wesley, 2005.\n2) Hamilton, Kim, and Russell Miles. Learning UML 2.0. O’Reilly, 2006.\nReferences:\n1) Cooper, James W. The Design Patterns Java Companion. Addison-Wesley, 1998.\n2) Horstmann, Cay. Object-Oriented Design & Patterns. 2nd ed., John Wiley & Sons, 2006.\n3) Larman, Craig. Applying UML and Patterns: An Introduction to Object-Oriented Analysis\nand Design and Iterative Development."
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 23,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0074",
+      "start": 1852,
+      "end": 2627,
+      "text": "Craig. Applying UML and Patterns: An Introduction to Object-Oriented Analysis\nand Design and Iterative Development. Pearson, 2008.\n4) http://www.omg.org/spec/UML/2.3/\nSoftware Testing Credits: 3\nPrerequisites: Software Engineering\nCourse Description:\nThis course provides students with specialized knowledge in software development life cycles,\nsoftware development models, software testing, software testing processes, fundamental\ndesigning and implementing testing techniques. After finishing the course, students will be able\nto understand terms, definitions, and concepts in software testing and they will be able to apply\nknowledge to design, execute, analyse and evaluate software quality. Besides that, students will\nhave the opportunity to do practical work using bug"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 23,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0075",
+      "start": 2530,
+      "end": 2677,
+      "text": "software quality. Besides that, students will\nhave the opportunity to do practical work using bug management tools and automation testing\ntools.\n23"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 24,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0076",
+      "start": 0,
+      "end": 682,
+      "text": "Textbooks:\n1) Ammann, Paul, and Jeff Offutt. Introduction to Software Testing. Cambridge University\nPress, 2008.\nReferences:\n1) Dustin, Elfriede. Effective Software Testing: 50 Specific Ways to Improve Your Testing.\nWiley Publishing, 2002.\n2) Myers, Glenford J. The Art of Software Testing. John Wiley & Sons, 2004.\n3) Nguyen, Hung Q. Testing Application on the Web: Testing Planning for Mobile and Internet-\nBased System. Wiley Publishing, 2003.\nModern Technologies on Software Engineering Credits: 3\nPrerequisites: Web programming\nCourse Description:\nThis course provides students with the ability to build an application using the MEAN stack by\nwriting as little code as possible"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 24,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0077",
+      "start": 600,
+      "end": 1244,
+      "text": "to build an application using the MEAN stack by\nwriting as little code as possible and taking a high-level view of the key components along the\nway. The students will use as many abstractions and templates as possible.\nMEAN is an acronym for the four main technologies (1) MongoDB: A non-relational database;\n(2) ExpressJS: A node framework that has powerful middleware features; (3) AngularJS: A\nfrontend JavaScript library created and maintained by Google that is used to create single-page\napplications; (4) Node.JS: A server-side JavaScript environment based on V8.\nTextbook:\n1) Holmes, Simon. Getting MEAN with Mongo, Express, Angular, and"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 24,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0078",
+      "start": 1145,
+      "end": 1898,
+      "text": "environment based on V8.\nTextbook:\n1) Holmes, Simon. Getting MEAN with Mongo, Express, Angular, and Node. Manning\nPublications Co., 2016.\nReferences:\n1) Haviv, Amos Q. MEAN Web Development. Packt Publishing, 2014.\nProgramming for Mobile Devices Credits: 3\nPrerequisites: Web programming\nCourse Description:\nThis course provides students with fundamentals used to develop Android Applications. The\nmain contents include Java concepts, Android Platform concepts, Android Application\nStructures, Android Libraries, and Android User Interface Design. After finishing this course,\nstudents will be able to analyse, design and choose appropriate libraries for developing full-stack\nAndroid Applications.\nTextbooks:\n1) Darwin, Ian F. Android Cookbook. O’Reilly"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 24,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0079",
+      "start": 1773,
+      "end": 2494,
+      "text": "appropriate libraries for developing full-stack\nAndroid Applications.\nTextbooks:\n1) Darwin, Ian F. Android Cookbook. O’Reilly Media, 2012.\n2) Lee, Wei-Meng. Beginning Android Development. Wrox, 2012.\nReferences:\n1) Lee, Wei-Meng. Beginning Android Development. Wrox, 2012.\nWeb Security Credits: 3\nPrerequisites: Information security, Web programming\nCourse Description:\nThis course provides students with knowledge about the major risks and basic popular attacking\ntypes into Web applications. This course also presents some defending methods against such\ntypes of attacks. The course also equips students with the knowledge and the ability to identify\nthreats and use appropriate tools and techniques to build a safe web"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 24,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0080",
+      "start": 2406,
+      "end": 2524,
+      "text": "ability to identify\nthreats and use appropriate tools and techniques to build a safe web application and protect it\n24"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 25,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0081",
+      "start": 0,
+      "end": 728,
+      "text": "from attacks.\nTextbooks:\n1) Bryan, S., and Vincent, L. Web Application Security – A Beginner’s Guide. McGraw Hill,\n2012.\n2) Ryan, B. Web Application Defender’s Cookbook. Wiley Publishing, Inc., 2013.\nReferences:\n1) Stuttard, Dafydd, and Marcus Pinto. The Web Application Hacker’s Handbook. Wiley, 2011.\n2) OWASP Top 10 - 2013.\nSoftware Project Management Credits: 3\nPrerequisites: none\nCourse Description:\nThis course provides students with basic terminology in information technology project\nmanagement, especially software project management. The course focuses on major knowledge\nareas involved in the software management process, including project planning, scope\nmanagement, requirement and change management, time and cost"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 25,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0082",
+      "start": 605,
+      "end": 1337,
+      "text": "software management process, including project planning, scope\nmanagement, requirement and change management, time and cost management, risk and human\nresource management. In this course, students are also equipped with basic skills in project\nplanning and various project management activities.\nTextbooks:\n1) Project Management Institute. A Guide to Project Management Body of Knowledge 5th ed.,\nPMI, 2013.\nReferences:\n1) Chemuturi, Murali K., and Thomas M. Cagley Jr. Software Project Management: Best\nPractices, Tools, and Techniques. J. Ross Publishing, 2010.\n2) Hughes, Bob, and Mile Cotterell. Software Project Management. 5th ed., McGraw-Hill,\n2009.\n3) Jalote, Pankaj. Software Project Management in Practice. Addison-Wesley,"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 25,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0083",
+      "start": 1214,
+      "end": 1947,
+      "text": "Project Management. 5th ed., McGraw-Hill,\n2009.\n3) Jalote, Pankaj. Software Project Management in Practice. Addison-Wesley, 2002.\nAdvanced Programming for Mobile Devices Credits: 3\nPrerequisites: Mobile programming\nCourse Description:\nIonic teaches web developers how to build cross-platform mobile apps for phones and tablets on\niOS and Android. Students will learn how to extend their web development skills to build\napplications that are indistinguishable from native iOS or Android projects.\nTextbooks:\n1) Ravulavaru, Arvind. Learning Ionic. Packt Publishing, 2015.\nReferences:\n1) Bohner, Michael. Building Mobile Apps with Ionic Framework. Michael Bohner, 2015.\n2) Wilken, Jeremy. Ionic in Action. Manning Publications Co, 2016."
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 25,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0084",
+      "start": 1842,
+      "end": 2405,
+      "text": "Ionic Framework. Michael Bohner, 2015.\n2) Wilken, Jeremy. Ionic in Action. Manning Publications Co, 2016.\nDatabase Systems Credits: 4\nPrerequisites: Database\nCourse Description:\nThis course covers the fundamentals of database architectures and database systems, focusing on\nbasics such as the data model, relational algebra, SQL and query optimization. The course also\nfeatures database design and relational design principles based on dependencies and normal\nforms. It is designed for undergraduate students; no prior database experience is assumed.\nTextbook:\n25"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 26,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0085",
+      "start": 0,
+      "end": 734,
+      "text": "1) Elmasri, Ramez, and Shamkant Navathe. Fundamentals of Database System. 7th ed., Texas,\nAddison-Wesley, 2015.\nReferences:\n1) Garcia-Molina, H., J. D. Ullman, and J. Widom. Database Systems - The Complete Book. 2nd\ned., New Jersey, Pearson Prentice Hall, 2008.\n2) Silberschatz, A., H. Korth, and S. Sudarshan. Database System Concepts. 6th ed., New York,\nMcGraw-Hill, 2010.\nDatabase Management Systems Credits: 3\nPrerequisites: Database\nCourse Description:\nThis course covers the fundamentals of database management systems, database programming,\nand principles of database administration. This course emphasizes database concepts,\ndevelopments, use and management in two main sections: database concepts and practice. The\nrelational"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 26,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0086",
+      "start": 623,
+      "end": 1399,
+      "text": "concepts,\ndevelopments, use and management in two main sections: database concepts and practice. The\nrelational database management system is the main focus of the course alongside the practical\ndesign of databases and developing database applications.\nTextbooks:\n1) Ramakrishnan, Raghu, and Johannes Gehrke. Database Management Systems. 3rd ed.,\nMcGraw Hill, 2003.\n2) Tutorials Point, Database Management System, www.tutorialspoint.com, 2015.\n3) https://docs.microsoft.com/en-us/sql/t-sql/statements/statements\nReferences:\n1) Elmasri, Ramez, and Shamkant Navathe. Fundamentals of Database System. 7th ed., Texas,\nAddison-Wesley, 2015.\n2) Garcia-Molina, H., J. D. Ullman, and J. Widom. Database Systems - The Complete Book. 2nd\ned., New Jersey, Pearson Prentice Hall, 2008.\n3)"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 26,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0087",
+      "start": 1309,
+      "end": 2002,
+      "text": "Database Systems - The Complete Book. 2nd\ned., New Jersey, Pearson Prentice Hall, 2008.\n3) Silberschatz, A., H. Korth, and S. Sudarshan. Database System Concepts. 6th ed., New York,\nMcGraw-Hill, 2010.\nData Warehouse Credits: 3\nPrerequisites: Database systems\nCourse Description:\nThis course provides students with basic knowledge of the data warehouse. In this course, the\nlearners will learn the basic concepts of data warehouse, data warehouse architecture, and\nmultidimensional models. They will gain hands-on experience in data warehouse design and use\nopen-source products for manipulating pivot tables and creating data integration workflows.\nBesides, students will also learn how to use"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 26,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0088",
+      "start": 1904,
+      "end": 2572,
+      "text": "pivot tables and creating data integration workflows.\nBesides, students will also learn how to use analytical elements of SQL supported by relational\ndatabase management systems for answering business intelligence questions.\nTextbooks:\n1) Jensen, Christian S., et al. Multidimensional Databases and Data Warehousing. Morgan &\nClaypool, 2010.\n2) Lane, Paul, et al. Oracle Database Data Warehousing Guide. 12c Release 1 (12.1), Oracle,\n2014.\nReferences:\n1) Casters, Matt, et al. Pentaho Kettle Solutions: Building Open Source ETL Solutions with\nPentaho Data Integration. Wiley, 2010.\n2) Elmasri, Ramez, and Shamkant Navathe. Fundamentals of Database Systems. 6th ed.,\n26"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 27,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0089",
+      "start": 0,
+      "end": 720,
+      "text": "Addison-Wesley, 2011.\n3) Kimball, Ralph, and Margy Ross. The Data Warehouse Toolkit: The Definitive Guide to\nDimensional Modelling. 3rd ed., Wiley, 2013.\n4) Microsoft. SQL Server 2012 Tutorials: Analysis Services - Multidimensional Modelling. SQL\nServer 2012 Books Online, 2012.\nData Mining Credits: 3\nPrerequisites: None\nCourse Description:\nThe course will cover various issues such as fundamental data mining concepts, algorithms, and\ncomputational paradigms. These algorithms and computational paradigms allow computers to\nfind patterns and regularities in databases and generally improve their performance through\ninteractions with data. Data mining is currently regarded as the key element of a more general\nprocess"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 27,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0090",
+      "start": 636,
+      "end": 1305,
+      "text": "data. Data mining is currently regarded as the key element of a more general\nprocess called knowledge discovery that deals with extracting useful knowledge from raw data.\nThe knowledge discovery process includes data selection, cleaning, coding, using different\nstatistical and machine learning techniques, and visualization of the generated structures.\nTextbook:\n1) Han, Jiawei. Data Mining: Concepts and Techniques. 3rd ed., Morgan Kaufmann, 2011.\nReferences:\n1) Kantardzic, Mehmed. Data Mining: Concepts, Models, Methods, and Algorithms. John\nWiley & Sons, 2003.\n2) Larose, Daniel T. Data Mining Methods and Models. John Wiley & Sons, 2006.\n3) Wu, X., et al. “Top 10"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 27,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0091",
+      "start": 1235,
+      "end": 1914,
+      "text": "Methods and Models. John Wiley & Sons, 2006.\n3) Wu, X., et al. “Top 10 Algorithms in Data Mining”. Knowl Inf Syst 14, 1–37, 2008.\nInformation Systems Analysis and Design Credits: 3\nPrerequisites: None\nCourse Description:\nSystem analysis and design deals with planning the development of information systems through\nunderstanding and specifying in detail what a system should do and how the components of the\nsystem should be implemented and work together. This course provides the concepts, skills,\nmethodologies, techniques, tools, and perspectives essential for systems analysts. It emphasizes\nthe development of information systems based on object-oriented analysis and design"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 27,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0092",
+      "start": 1799,
+      "end": 2502,
+      "text": "systems analysts. It emphasizes\nthe development of information systems based on object-oriented analysis and design methods.\nStudents are required to go through the steps of the systems analysis and design process to solve\nreal-life problems.\nTextbook:\n1) Solms, Fritz. Object-Oriented Analysis and Design using UML. Solms Training, Consulting\nand Development (STCD), 2012.\nReferences:\n1) Bennett, S., S. McRobb, and R. Farmer. Object-Oriented Systems Analysis and Design Using\nUML. 4th ed., McGraw Hill, 2010.\n2) Booch, G., I. Jacobson, and J. Rumbaugh. The Unified Modelling Language for Object-\nOriented Development. Documentation set, version 1.0, Rational Software Corporation,\n1997.\n3) Dennis, A.,"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 27,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0093",
+      "start": 2385,
+      "end": 2692,
+      "text": "for Object-\nOriented Development. Documentation set, version 1.0, Rational Software Corporation,\n1997.\n3) Dennis, A., B. H. Wixom, and D. Tegarden. Systems Analysis and Design with UML Version\n2.0. John Wiley & Sons, 2005.\nDatabase Security Credits: 3\nPrerequisites: Database system, Information Security\n27"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 28,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0094",
+      "start": 0,
+      "end": 720,
+      "text": "Course Description:\nThis course provides fundamental knowledge about data and database security. It also presents\nmodels as well as basic approaches and methods to implement database security: data encryption,\naccess control, etc. By the end of this course, students will be able to implement security\nmechanisms in database management systems. Moreover, the course offers students the\nopportunity to develop soft skills such as teamwork and public presentation.\nTextbooks:\n1) Ben-Natan, Ron. Implementing Database Security, and Auditing. Elsevier, 2005.\n2) Bishop, Matt. Computer Security: Art and Science. Addison-Wesley, 2002.\nReferences:\n1) Afyouni, Sam. Database Security and Auditing: Protecting Data Integrity and"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 28,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0095",
+      "start": 599,
+      "end": 1322,
+      "text": "Science. Addison-Wesley, 2002.\nReferences:\n1) Afyouni, Sam. Database Security and Auditing: Protecting Data Integrity and Accessibility.\nBoston, Course Technology Press, 2005.\n2) Ben-Natan, Ron. How To Secure and Audit Oracle 10g & 11g. CRC Press, 2009.\n3) Bertino, Elisa, Gabriel Ghinita, and Ashish Kamra. Access Control for Databases: Concepts\nand Systems. Now Publishers, 2011.\n4) Clarke, Justin. SQL Injection Attacks, and Defense. Syngress, 2012.\n5) Gertz, Michael, and Sushil Jajodia. Handbook of Database Security: Applications and\nTrends. Springer, 2009.\n6) Walters, R., and G. Fritchey. Beginning SQL Server 2012 Administration. Apress, 2012.\nComputer Architecture and Assembly Languages Credits: 3\nPrerequisites:"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 28,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0096",
+      "start": 1196,
+      "end": 1955,
+      "text": "Beginning SQL Server 2012 Administration. Apress, 2012.\nComputer Architecture and Assembly Languages Credits: 3\nPrerequisites: None\nCourse Description:\nThis course provides students with basic knowledge in computer architecture and those attributes\nthat have a direct impact on the logical execution of a program, the operational units and their\ninterconnection that realize the architectural specifications. The students also get to know x86\nprocessor organization, instruction set, memory segmentation, addressing modes, how to\nassemble a program with assembly language and debug low-level language program.\nTextbooks:\n1) Stallings, William. Computer Organization and Architecture. 9th ed., Pearson Education,\nPrentice-Hall, 2013.\nReferences:\n1) Nguyễn Đăng"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 28,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0097",
+      "start": 1831,
+      "end": 2536,
+      "text": "William. Computer Organization and Architecture. 9th ed., Pearson Education,\nPrentice-Hall, 2013.\nReferences:\n1) Nguyễn Đăng Quang. Computer Organization and Architecture lecture notes. 2015.\n2) Đinh Công Đoan. Bài Giảng Cấu Trúc Máy Tính Và Hợp Ngữ. Khoa CNTT Trường, ĐH.\nSPKT Tp. HCM, 2008.\nOperating Systems Credits: 3\nPrerequisites: Computer Architecture and Assembly language\nCourse Description:\nThis course provides students with basic knowledge of the operating system, including the\ngeneral model, structure, functions, basic components of the operating system, and basic\nprinciples for building operating systems. The students also get to know the structure and\napplication of basic principles in"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 28,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0098",
+      "start": 2445,
+      "end": 2777,
+      "text": "systems. The students also get to know the structure and\napplication of basic principles in specific operating systems, as well as research and simulate OS\ndevice drivers through system programming.\nTextbook:\n1) Silberschatz, Abraham, Peter Baer Galvin, and Greg Gagne. Operating System Concepts.6th\ned., Wiley, 2001.\nReferences:\n28"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 29,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0099",
+      "start": 0,
+      "end": 740,
+      "text": "1) Stallings, William. Operating Systems: Internals and Design Principles. 8th ed., Pearson,\n2014.\nNetworking Essentials Credits: 3\nPrerequisites: None\nCourse Description:\nThis course provides students with knowledge of basic network fundamentals, network\ntopologies, networking operating systems, and common network protocols. This course also\nprovides knowledge and skills related to network administration for popular network operating\nsystems such as Windows OS and Linux OS.\nReferences:\n1) Bresnahan, Christin, and Richard Blum. LPIC-2 Linux Professional Institute Certification\nStudy Guide. 2nd ed., Sybex, 2016.\n2) Odom, Wendell. CCENT/CCNA ICND1 – Official Cert Guide. Cisco Press, 2016.\n3) Odom, Wendell. CCNA Routing and Switching"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 29,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0100",
+      "start": 648,
+      "end": 1377,
+      "text": "ICND1 – Official Cert Guide. Cisco Press, 2016.\n3) Odom, Wendell. CCNA Routing and Switching – Official Cert Guide. Cisco Press, 2016.\n4) Smith, Roderick W. LPIC-1 Linux Professional Institute Certification Study Guide. 3rd ed.,\nSybex, 2013.\n5) Thomas, Orin. Training Guide: Administering Windows Server 2012 R2. Microsoft Press,\n2014.\n6) Tulloch, Mitch. Training Guide: Installing and Configuring Windows Server 2012 R2.\nMicrosoft Press, 2014.\nAdvanced Networking Technology Credits: 3\nPrerequisites: Networking Essentials\nCourse Description:\nThis course provides students with knowledge in the routing technologies, characteristics of\nrouting protocols, VLANs, VTP, STP, Inter-VLAN routing, ACL, NAT, WAN. Moreover, this\ncourse"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 29,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0101",
+      "start": 1266,
+      "end": 1964,
+      "text": "characteristics of\nrouting protocols, VLANs, VTP, STP, Inter-VLAN routing, ACL, NAT, WAN. Moreover, this\ncourse provides students with an understanding of the core issues and awareness of proposed\nsolutions so they can actively follow and participate in the development of network technologies.\nThis course also offers students the opportunity to develop soft skills such as teamwork and\npublic presentation.\nReferences:\n1) Odom, Wendell. CCENT/CCNA ICND1 – Official Cert Guide. Cisco Press, 2016.\n2) Odom, Wendell. CCNA Routing and Switching – Official Cert Guide. Cisco Press, 2016.\nUnix Operating System Credits: 3\nPrerequisites: Networking essentials\nCourse Description:\nThis course is designed"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 29,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0102",
+      "start": 1845,
+      "end": 2570,
+      "text": "2016.\nUnix Operating System Credits: 3\nPrerequisites: Networking essentials\nCourse Description:\nThis course is designed to give experienced Unix/Linux users the skills and knowledge needed\nto be qualified system administrators. The students are introduced to specialized knowledge of\nthe structure, operations of the Unix/Linux file system, Shell programming skills, Unix/Linux\nsystem, and network services administration. The students will deal with and solve real-life\nproblems in setting up, writing scripts and administrating system/ network services on\nUnix/Linux operation system. The students will discuss the various aspects of the problem,\nvarious possible solutions, and try them all.\nTextbooks:\n1) Nguyen Thi Thanh"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 29,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0103",
+      "start": 2478,
+      "end": 2627,
+      "text": "of the problem,\nvarious possible solutions, and try them all.\nTextbooks:\n1) Nguyen Thi Thanh Van. Unix Network Operation System. 2008.\nReferences:\n29"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 30,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0104",
+      "start": 0,
+      "end": 715,
+      "text": "1) Glass, Graham, and King Ables. Linux for Programmers and Users. Prentice Hall, 2006.\n2) Nemeth, Evi, et al. UNIX and Linux System Administration Handbook. 4th ed., Pearson\nEducation Inc., 2010.\n3) Smith, Roderick W. LPIC-1: Linux Professional Institute Certiﬁcation Study Guide. 3rd ed.,\nSYBEX Inc., 2013.\nComputer Networks Design Credits: 3\nPrerequisites: Networking Essentials, Advanced Networking Technology\nCourse Description:\nThis course provides students with knowledge in network design processes and phases; designing\nnetworks with 3 class models; designing Local Area Network (LAN), Wireless LAN (WLAN),\nWide Area Network (WAN); designing with High availability and Load balancing.\nReferences:\n1) Bruno,"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 30,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0105",
+      "start": 608,
+      "end": 1406,
+      "text": "(WLAN),\nWide Area Network (WAN); designing with High availability and Load balancing.\nReferences:\n1) Bruno, Anthony. CCDA Official Cert Guide. Cisco Press, 2016.\n2) Wilkins, Sean. Designing for Cisco Internetwork Solutions (DESIGN). Cisco Press, 2011.\nNetworks Security Credits: 3\nPrerequisites: Networking Essentials, Information Security\nCourse Description:\nThis course provides students with knowledge in network security technologies, network security\nanalysis tools, Firewall, Intrusion Detection System/Intrusion Prevention System (IDS/IPS),\nSecurity Information and Event Management (SIEM).\nReferences:\n1) Chapman, Chris. Network Performance and Security. SynGress, 2016.\n2) Gibson, Darryl. CompTIA Security+: Get Certified Get Ahead. CompTIA, 2014.\n3) Maiwald, Eric. Fundamentals of Network"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 30,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0106",
+      "start": 1298,
+      "end": 2018,
+      "text": "Darryl. CompTIA Security+: Get Certified Get Ahead. CompTIA, 2014.\n3) Maiwald, Eric. Fundamentals of Network Security. McGraw Hill, 2010.\n4) McNab, Chris. Network Security Assessment. 3rd ed., O’Reilly Media, 2016.\n5) Stallings, William. Network Security Essentials. 4th ed., Prentice Hall, 2011.\nNetworks Programming Credits: 3\nPrerequisites: Networking Essentials, Introduction to programming\nCourse Description:\nThis course is designed to provide knowledge and skills in the analysis and design of computer\nnetworks by focusing on network programming. Through this course, students are equipped with\nbasic knowledge about the Socket API library on Windows, object classes in System.NET or\njava.net. Students can build"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 30,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0107",
+      "start": 1923,
+      "end": 2648,
+      "text": "the Socket API library on Windows, object classes in System.NET or\njava.net. Students can build data transmission applications at the Network layer with UDP, TCP,\nICMP protocols and distributed applications using RMI. They can also apply knowledge of the\ncourse to program network management applications.\nTextbooks:\n1) Blum, Richard. C# Network Programming. SYBEX, 2003.\n2) Harold, Elliotte Rusty. Java Network Programming. 4th ed., O’Reilly Media Inc., 2014.\nEmbedded Systems Credits: 3\nPrerequisites: Computer Architecture\nCourse Description:\nThis course provides students with basic knowledge of embedded systems, including the basic\nconcepts of embedded systems, the properties of embedded applications; basic components"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 30,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0108",
+      "start": 2532,
+      "end": 2743,
+      "text": "systems, including the basic\nconcepts of embedded systems, the properties of embedded applications; basic components of\nan embedded system; embedded system design process; ARM microcontroller; ARM instruction\n30"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 31,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0109",
+      "start": 0,
+      "end": 729,
+      "text": "set; C programming language for embedded systems; and embedded programming for arm\nmicrocontroller.\nTextbooks:\n1) Crowley, Patrick, and Peter Barry. Modern Embedded Computing – Designing Connected,\nPervasive, Media-Rich Systems. Morgan Kaufmann Publishers, Inc., 2012.\n2) Lee, Edward A., and Sanjit A. Seshia. Introduction to Embedded Systems – A Cyber-Physical\nSystems Approach. MIT Press, 2014.\nReferences:\n1) Vahid, Frank, and Tony Givargis. Embedded System Design: A Unified Hardware/Software\nApproach. John Wiley & Sons Inc., 2002.\n2) Valvano, Jonathan W. Embedded Systems: Introduction to Arm®. Cortex (TM)-M Micro-\ncontrollers (Volume 1). 5th ed., CreateSpace Independent Publishing Platform, 2012.\n3) Valvano, Jonathan W."
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 31,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0110",
+      "start": 615,
+      "end": 1393,
+      "text": "Micro-\ncontrollers (Volume 1). 5th ed., CreateSpace Independent Publishing Platform, 2012.\n3) Valvano, Jonathan W. Embedded Systems: Real-Time Interfacing to Arm®. Cortex™-M\nMicrocontroller. 2nd ed., CreateSpace Independent Publishing Platform, 2012.\n4) Yiu, Joseph. The Definitive Guide to the ARM Cortex-M3. Elsevier Newnes, 2007.\nNetwork Monitoring Systems Credits: 3\nPrerequisites: Networking Essentials, Advanced Networking\nCourse Description:\nThis course provides students with knowledge of the components of a network monitoring\nsystem; knowledge of implementing a network monitoring system, network monitoring\nprotocols, network monitoring tools, and alert systems.\nReferences:\n1) Bejtlich, Richard. The Practice of Network Security Monitoring. No Starch Press, 2013.\n2)"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 31,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0111",
+      "start": 1289,
+      "end": 2048,
+      "text": "References:\n1) Bejtlich, Richard. The Practice of Network Security Monitoring. No Starch Press, 2013.\n2) Kundu, Dinangkur, and S. M. Ibrahim Lavlu. Cacti 0.8 Network Monitoring. Packt\nPublishing, 2009.\n3) Olups, Rihards. Zabbix Network Monitoring. 2nd ed., Packt Publishing, 2016.\n4) Ryder, Tom. Nagios Core Administration Cookbook. 2nd ed., Packt Publishing, 2016.\nWireless Networks Credits: 3\nPrerequisites: Networking Essentials\nCourse Description:\nThis course provides students with basic knowledge in wireless and mobile networks, including\napplications, history of the wireless networks, future wireless network applications, features of\nwireless environment and signal modulation techniques, multi-access methods, cell phone\nnetworks, and wireless LAN."
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 31,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0112",
+      "start": 1930,
+      "end": 2472,
+      "text": "of\nwireless environment and signal modulation techniques, multi-access methods, cell phone\nnetworks, and wireless LAN.\nTextbooks:\n1) Schiller, Jochen H. Mobile Communication. 3rd ed., Prentice Hall, 2007.\nReferences:\n1) Rappaport, Theodore S. Wireless communications: Principle and practice. 2nd ed., Prentice\nHall.\n2) Stallings, William. Wireless Communications and Networks. Prentice Hall, 2005.\nSpeech Processing Credits: 3\nCourse Description:\nThis course provides students with the knowledge and skills to write basic speech processing\n31"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 32,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0113",
+      "start": 0,
+      "end": 718,
+      "text": "programs. Based on this foundation, students will be able to solve fundamental problems in\nspeech processing, specifically speech recognition and synthesis with a small vocabulary.\nDigital Image Processing Credits: 3\nCourse Description:\nThis course provides students with the knowledge and skills to write basic digital image\nprocessing programs. Based on this foundation, students will be able to solve problems such as\nenhancing image quality, describing characteristic information of objects in images, and\nrecognizing objects in images.\nMathematics for Artificial Intelligence Credits: 3\nCourse Description:\nThis course provides students with two parts:\nPart 1: Basic mathematical knowledge such as linear algebra,"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 32,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0114",
+      "start": 617,
+      "end": 1377,
+      "text": "course provides students with two parts:\nPart 1: Basic mathematical knowledge such as linear algebra, vector calculus, analytical\ngeometry, matrix analysis, probability, distribution, and optimization.\nPart 2: Application of mathematical concepts from Part 1 to solve fundamental problems in\nartificial intelligence, such as regression, dimensionality reduction, density estimation, and\nclassification. Based on this foundation, students can apply the knowledge from this course to\nstudy subsequent subjects in artificial intelligence, such as machine learning and deep learning.\nIntroduction to Data Science Credits: 3\nCourse Description:\nThis course equips learners with fundamental knowledge about the concepts, algorithms, and\napplications of data science."
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 32,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0115",
+      "start": 1262,
+      "end": 2067,
+      "text": "course equips learners with fundamental knowledge about the concepts, algorithms, and\napplications of data science. Learners will also experience libraries and open-source tools to\nimplement and test algorithms for data analysis. The topics covered in this course include: basic\nconcepts and applications of data science, issues related to the data preprocessing process,\nclassification algorithms, regression (linear and logistic regression, k-NN, decision tree, random\nforest, neural network), clustering algorithms (k-means clustering, mixture models, hierarchical\nagglomerative clustering AGNES, density-based clustering DBSCAN), dimensionality\nreduction methods (PCA, LDA, Autoencoder), and metrics and methods for evaluating\nalgorithms.\nArtificial Intelligence for IOT Credits: 3\nCourse Description:"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 32,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0116",
+      "start": 1954,
+      "end": 2663,
+      "text": "and metrics and methods for evaluating\nalgorithms.\nArtificial Intelligence for IOT Credits: 3\nCourse Description:\nThis course provides students with a foundation of knowledge and methods for applying AI in\nIoT. Students will gain the ability to build IoT applications and make them more intelligent by\nincorporating knowledge of artificial intelligence, machine learning, and deep learning.\nStudents will also learn how to use tools like TensorFlow and Keras.\nParallel Computing Credits: 3\nCourse Description:\nThis course provides fundamental knowledge about parallel application design and development\ntechniques. In addition, students will be equipped with skills in building applications using MPI\n(Message"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 32,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0117",
+      "start": 2557,
+      "end": 2748,
+      "text": "techniques. In addition, students will be equipped with skills in building applications using MPI\n(Message Passing Interface), OpenMP, and parallel programming on GPUs (Graphics Processing\n32"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 33,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0118",
+      "start": 0,
+      "end": 695,
+      "text": "Units) using the CUDA library\nBig Data Processing Credits: 3\nCourse Description:\nThis course equips learners with fundamental knowledge about concepts and techniques for\nprocessing big data. The topics covered in the course include basic concepts, issues related to\nprocessing, storage, querying, and analysis of big data. Learners can experience libraries and\nopen-source tools such as Hadoop, Hive, Pig, and Spark.\nDeep Learning Credits: 3\nCourse Description:\nThis course provides foundational knowledge and helps build skills in using deep learning\ntechniques to solve machine learning problems. The main topics include basics of neural\nnetworks, implementing ANNs using TensorFlow APIs, data"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 33,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0119",
+      "start": 589,
+      "end": 1358,
+      "text": "problems. The main topics include basics of neural\nnetworks, implementing ANNs using TensorFlow APIs, data preprocessing, training deep\nANNs, convolutional neural networks (CNNs), and recurrent neural networks (RNNs).\nNatural Language Processing Credits: 3\nCourse Description:\nThis course equips learners with fundamental knowledge about the concepts and techniques of\nnatural language processing (NLP). Students can experience libraries and open-source tools for\nnatural language processing. The topics covered in this course include applications and\nchallenges of natural language processing, problems and models in NLP such as sentiment\nclassification, text retrieval, text representation, machine translation, and other related topics.\nReinforce Learning Credits: 3"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 33,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0120",
+      "start": 1229,
+      "end": 2006,
+      "text": "classification, text retrieval, text representation, machine translation, and other related topics.\nReinforce Learning Credits: 3\nCourse Description:\nThis course provides foundational knowledge and helps build skills in using reinforcement\nlearning techniques to solve artificial intelligence problems. The main topics include basics of\nreinforcement learning, OpenAI Gym and Pytorch libraries, Cross-Entropy methods, Deep Q-\nlearning, Policy gradients, REINFORCE, and Actor-Critic.\n11. Program Implementation Guidelines\na. The training program is implemented in accordance with the current regulations for full-time\nuniversity-level credit-based training, as stipulated by the Ministry of Education and Training\nand Ho Chi Minh City University of Technology and Education.\nThe"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 33,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0121",
+      "start": 1916,
+      "end": 2391,
+      "text": "of Education and Training\nand Ho Chi Minh City University of Technology and Education.\nThe specified hours are calculated as follows:\n● 1 credit = 15 hours of theoretical lectures or in-class discussions\n● 1 credit = 30 hours of laboratory work or practical exercises\n● 1 credit = 45 hours of self-study\n● 1 credit = 45 - 90 hours of on-site internship\n● 1 credit = 45 - 60 hours for project work or graduation thesis\nThe total hours for a course must be a multiple of 15.\n33"
+    },
+    {
+      "doc": "FIE_Công nghệ thông tin 150TC_K25_English.pdf",
+      "page": 34,
+      "version": "6cee81c62695cdcaaada51b7a50ed6cf4d71133bef8e4c772eddf7d430a599c6",
+      "method": "pdf",
+      "id": "C0122",
+      "start": 0,
+      "end": 594,
+      "text": "b. Foreign language output standards are determined by the university's Academic Council at\nthe beginning of each admission intake. During their studies, the university will monitor\nstudents' foreign language proficiency development each academic year to decide the number\nof course credits students are allowed to register for per semester. Students may self-study or\nenroll in the foreign language competency development program according to the university's\nplan.\nHo Chi Minh City, Date of Review: 16th Jun,2025\nRECTOR DEAN\nAssoc. Prof. Dr. Le Hieu Giang Assoc. Prof. Dr. Truong Dinh Nhon\n34"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 1,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0001",
+      "start": 0,
+      "end": 59,
+      "text": "UNDERGRADUATE CURRICULUM MANUAL\nINFORMATION TECHNOLOGY\n2021"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 2,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0002",
+      "start": 0,
+      "end": 630,
+      "text": "I. CURRICULUM\n1st Semester\nNo. Course ID Course Title Credits Prerequisite\n1 LLCT130105E Philosophy of Marxism-Leninism 3\n2 MATH132401E Calculus 1 3\n3 EHQT130137E Academic English 1 3\n4 EHQT130237E Academic English 2 3\n5 INIT130185E Introduction to IT 3\n6 INPR130285E Introduction to Programming 3\n7 Physical Education 1 0(1)\nTotal 18\n2nd Semester\nNo. Course ID Course Title Credits Prerequisite\n1 LLCT120205E Political Economics of Marxism and 2\nL i i\n2 LLCT120405E Scientific socialism 2\n3 MATH132501E Calculus 2 3\n4 MATH143001E Linear Algebra and Algebraic Structure 4\n5 EHQT330337E Academic English 3 3\n6 TEEN123785E Technical"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 2,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0003",
+      "start": 531,
+      "end": 963,
+      "text": "Linear Algebra and Algebraic Structure 4\n5 EHQT330337E Academic English 3 3\n6 TEEN123785E Technical English 1 2\n7 General knowledge Elective 1 2\n8 PRTE230385E Programming techniques 3\n9 PHYS130902E Physics 1 3\n10 Physical Education 2 0(1)\nTotal 24\n3rd Semester\nNo. Course ID Course Title Credits Prerequisite\n1 EHQT330437E Academic English 4 3\n2 TEEN124785E Technical English 2 3\n3 DIGR230485E Discrete Mathematics & Graphs Theory 3"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 3,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0004",
+      "start": 0,
+      "end": 659,
+      "text": "4 DASA230179E Data Structure and Algorithm 3\n5 OOPR230279E Object-Oriented Programming 3\n6 EEEN231780E Basic Electronics (IT) 3\n7 DBSY230184E Database System 3\n8 Physic 1 - Laboratory 1\n9 General knowledge Elective 2 2\n10 Physical Education 3 0(3)\nTotal 24\n4th Semester\nNo. Course ID Course Title Credits Prerequisite\n1 DBMS330284E Database Management System 3\n2 WIPR230579E Windows Programming 3\n3 OPSY330280E Operating System 3\n4 CAAL230180E Computer Architecture and Assembly Language 3\n5 NEES330380E Networking Essentials 3\n6 PRBE214262E Practice Basic Electronics 1\n7 MATH132901E Probability and application 3\n8 LLCT120314E Ho Chi Minh’s Ideology 2\nTotal"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 3,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0005",
+      "start": 569,
+      "end": 1000,
+      "text": "1\n7 MATH132901E Probability and application 3\n8 LLCT120314E Ho Chi Minh’s Ideology 2\nTotal 21\n5th Semester\nNo. Course ID Course Title Credits Prerequisite\n1 GELA220405E General law (*) 3\n2 WEPR330479E Web Programming 3\n3 ARIN330585E Artificial Intelligence 3\n4 INSE330380E Information Security 3\n5 PROJ215879E IT Project 1\n6 IT Core elective 1 3\n7 IT Core elective 2 3\n8 LLCT230214E History of Vietnamese Communist Party 2\nTotal 20"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 4,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0006",
+      "start": 0,
+      "end": 667,
+      "text": "(*) will be studied in semester 1 for 2021 curriculum onward\n6th Semester\nNo. Course ID Course Title Credits Prerequisite\n4 IT Core Elective 3 3\n4 IT Core Elective 4 3\n5 IT Specialized Elective 1 3\nSoftware Engineering Concentration\n6 OOSE330679E Object-Oriented Software Engineering 3\n7 DEPA330879E Software Design Patterns 3\n8 MOPR331279E Mobile Programming 3\nNetworking and Network Security Concentration\n6 INSE331980E Cryptography 3\n7 ADNT330580E Advanced Networking Technology 3\n8 ETHA332080E Ethical Hacking 3\nInformation System Concentration\n6 ISAD330384E Information System Analysis and Design 3\n7 BDES333877E Big Data Essentials 3\n8 DAMI330484E Data Mining 3"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 4,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0007",
+      "start": 582,
+      "end": 1033,
+      "text": "Analysis and Design 3\n7 BDES333877E Big Data Essentials 3\n8 DAMI330484E Data Mining 3\nTotal 18\n7th Semester\nNo. Course ID Course Title Credits Prerequisite\n1 ITEN420885E Information Technology Enterprise 2\n2 ITIN441085E Internship 4\nSoftware Engineering Concentration\n3 SOTE431079E Software Testing 3\n4 MTSE431179E New Technologies in Software 3\nEngineering\n5 POSE431479E Project in Software Engineering 3\nNetworking and Network Security Concentration"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 5,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0008",
+      "start": 0,
+      "end": 659,
+      "text": "3 CNDE430780E Computer Network Design 3\n4 NSEC430880E Network Security 3\n5 POCN431280E Project on Networking & Network Security 3\nInformation System Concentration\n3 BDAN333977E Big Data Analysis\n3\n4 DBSE431284E Database Security 3\n5 POIS431184E Project on Information System\n3\nTotal\n15\n8th Semester\nNo. Course ID Course Title Credits Prerequisite\n1 IT Specialized Elective 2 3\n2 GRPR471979E Capstone Project 7\nTotal 10\nELECTIVE COURSES\nGeneral Knowledge Courses (4 credits)\nNo. Course ID Course Title Credits Note\n1 GEEC220105E General Economics 2\n2 INMA220305E Introduction to Management 2\n3 INLO220405E Introduction to Logics 2\n4 LESK120190E Learning Skills"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 5,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0009",
+      "start": 550,
+      "end": 974,
+      "text": "INMA220305E Introduction to Management 2\n3 INLO220405E Introduction to Logics 2\n4 LESK120190E Learning Skills 2\n5 SYTH220491E Systematic Thinking 2\n6 PLSK120290E Planning Skill 2\n7 IVNC320905E Introduction to the Vietnamese Culture 2\n8 INSO321005E Introduction to Sociology 2\n9 ENPS220591E Engineering Psychology 2\n10 WOPS120390E Workplace Skills 2\n11 REME320690E Research Methodology 2\nIT Core Elective Courses (12 credits)"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 6,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0010",
+      "start": 0,
+      "end": 748,
+      "text": "Note\nNo. Course ID Course Title Credits\n1 ADPL331379E Advanced Programming Language 3(2+1)\n2 ESYS431080E Embedded Systems 3(2+1)\n3 ITPM430884E Information Technology Project Management 3(2+1)\n4 ECOM430984E Electronic Commerce 3(2+1)\n5 WESE431479E Web Security 3(2+1)\n6 CLCO332779E Cloud Computing 3(2+1)\n7 INOT431780E Internet of Things 3(2+1)\n8 DIPR430685E Digital Image Processing 3(2+1)\n9 MALE431085E Machine Learning 3(2+1)\nSpecialized Courses (9 credits)\nNo. Course ID Course Title Credits Note\n1 SEEN431579E Search Engine 3(2+1)\nAdvanced Mobile Programming 3(2+1)\n2 ADMP431879E\nHuman-Computer Interaction 3(2+1)\n3 HCIN431979E\nEducational Software Design 3(2+1)\n4 ESDN432079E\nBig Data Analysis 3(2+1)\n5 BDAN333977E\n6 DAWH430784E Data Warehouse"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 6,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0011",
+      "start": 644,
+      "end": 1232,
+      "text": "Software Design 3(2+1)\n4 ESDN432079E\nBig Data Analysis 3(2+1)\n5 BDAN333977E\n6 DAWH430784E Data Warehouse 3(2+1)\nInformation Research 3(2+1)\n7 INRE431084E\nDigital Forensics 3(2+1)\n8 DIFO432180E\n9 NSMS432280E Network Security Monitoring System 3(2+1)\nWireless and Mobile Security 3(2+1)\n10 WISE432380E\n11 CLAD432480E Cloud Computing Administration 3(2+1)\nNetwork Programming 3(2+1)\n12 NPRO430980E\nMalware Analysis 3(2+1)\n13 MAAN431680E\n14 OOSD330879E Object-Oriented Software Design 3(2+1)\nWeb Security 3(2+1)\n15 WESE331479E\n16 ADDB331784E Advanced Database 3(2+1)\nERP 3(2+1)\n17 ERPC431984E"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 7,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0012",
+      "start": 0,
+      "end": 785,
+      "text": "18 DLEA432085E Deep Learning 3(2+1)\nSoftware project management 3(2+1)\n19 SOPM431679E\nII. COURSE DESCRIPTIONS\nIntroduction to Information Technology Credits: 3\nPrerequisites: None\nCourse Description:\nThis course provides students with a broad range of introductory IT concepts; General knowledge\nof contemporary information technology and job skills required to enter the IT market, especially\nsoft skills. An introduction Computational Thinking and Python programming are also included.\nTextbooks:\nThis course has no textbook.\nReferences:\n1) Dawson, Michael. Python Programming for the Absolute Beginner. 3rd ed., Course\nTechnology, 2010.\n2) ITL ESL. Introduction to Information Technology. Pearson Education India, 2013.\n3) http://www.cs4fn.org/computationalthinking/\nIntroduction to"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 7,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0013",
+      "start": 640,
+      "end": 1414,
+      "text": "2) ITL ESL. Introduction to Information Technology. Pearson Education India, 2013.\n3) http://www.cs4fn.org/computationalthinking/\nIntroduction to Programming Credits: 3\nPrerequisites: None\nCourse Description:\nThis course provides students with basic programming concepts using C/C++ programming\nlanguage, knowledge of data presentation in computing, numeric systems, and methods to solve a\nprogramming problem. Moreover, this course presents computational thinking, programming\nstyles, approaches to problem-solving and instructions to create console applications using the\nstandard I/O routines in C/C++ with MS Visual Studio.\nTextbooks:\n1) Kernighan, Brian W., and Dennis M. Ritchie. The C Programming Language. Prentice Hall\nInternational Editions, 1997.\n2) King, K. N. C"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 7,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0014",
+      "start": 1317,
+      "end": 1801,
+      "text": "Ritchie. The C Programming Language. Prentice Hall\nInternational Editions, 1997.\n2) King, K. N. C Programming: A Modern Approach. 2nd ed., W.W. Norton, 2008.\nReferences:\n1) Prinz, Peter, and Ulla Kirch-Prinz. A Complete Guide to Programming in C++. Jones and\nBartlett Publishers, 2002.\n2) Raman, Rajar. Fundamentals of Computers. Prentice Hall, 2002.\n3) Shaw, Zed A. Learn C The Hard Way. Addison-Wesley, 2016.\nProgramming Techniques Credits: 3\nPrerequisites: None\nCourse Description:"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 8,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0015",
+      "start": 0,
+      "end": 693,
+      "text": "This is an intermediate course with an emphasis on specialized knowledge in the design and\nanalysis of efficient algorithms. Students are exposed to various algorithm design paradigms. The\nmodule serves two purposes: to improve students’ ability to design algorithms in different areas\nand to prepare students for the study of more advanced algorithms. The module covers lower and\nupper bounds, recurrences, basic algorithm paradigms such as prune-and-search, dynamic\nprogramming, recursion, big-numbers, divide and conquer, greedy algorithms and some selected\nadvanced topics.\nTextbooks:\n1) Knuth, Donald E. The Art of Computer Programming – Vol. 2. 3rd ed., Addison Wesley, 1997.\nReferences:"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 8,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0016",
+      "start": 606,
+      "end": 1293,
+      "text": "E. The Art of Computer Programming – Vol. 2. 3rd ed., Addison Wesley, 1997.\nReferences:\n1) Cormen, Thomas H., et al. Introduction to Algorithms. 3rd ed., MIT Press, 2009.\n2) Kernighan, Brian W., and Dennis M. Ritchie. The C Programming Language. Prentice Hall\nInternational Editions, 1997.\n3) Lê Minh Hoàng. Algorithms and Programming. University of Pedagogy, Hanoi, 2006.\n4) Skiena, Steven S., and Miguel A. Revilla. Programming Challenges. Springer, 2003.\nDiscrete Mathematics and Graph Theory Credits: 3\nPrerequisites: None\nCourse Description:\nThe discrete mathematics part of the course provides students with basic knowledge of sets,\npropositional logic, predicates and quantifiers,"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 8,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0017",
+      "start": 1183,
+      "end": 1941,
+      "text": "of the course provides students with basic knowledge of sets,\npropositional logic, predicates and quantifiers, rules of inference, equivalence relations, partial\norderings, Boolean functions, representing Boolean functions, logic gates, and minimization of\ncircuits. The graph theory part of the course provides students with basic knowledge of graphs and\ngraph models, graph terminologies, representing graphs, graph isomorphism, connectivity, Euler\nand Hamilton paths, shortest-path problems, introduction to trees, tree traversal, spanning trees\nand minimum spanning trees.\nTextbooks:\n1) Rosen, Kenneth H. Discrete Mathematics and Its Applications. 7th ed., McGraw-Hill\nCompanies, Inc, 2012.\nReferences:\n1) Dang Truong Son, et al. Discrete Mathematics and"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 8,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0018",
+      "start": 1839,
+      "end": 2419,
+      "text": "ed., McGraw-Hill\nCompanies, Inc, 2012.\nReferences:\n1) Dang Truong Son, et al. Discrete Mathematics and Graph Theory. Vietnam National\nUniversity, Ho Chi Minh City Publishing Company, 2016.\n2) Nguyen Huu Anh. Discrete Mathematics. Vietnam National University, Ho Chi Minh City\nPublishing Company, 2003.\n3) Seymour L., and Marc L. Discrete Mathematics. McGraw-Hill Companies, Inc, 2007\n4) Tran Ngoc Danh. Advanced Discrete Mathematics. Vietnam National University, Ho Chi Minh\nCity Publishing Company, 2004.\nArtificial Intelligence Credits: 3\nPrerequisites: None\nCourse Description:"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 9,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0019",
+      "start": 0,
+      "end": 810,
+      "text": "This course aims to provide students with knowledge of AI applications; knowledge on search\nmethods for solving problems (blind, experience, optimization, competition); knowledge of\nrepresentation and argument, semantic network, expert system, machine learning; knowledge and\nskills relating to developing smart applications.\nReferences:\nhttp://library.thinkquest.org/2705/\nData Structures and Algorithms Credits: 3\nPrerequisites: Introduction to programming, Programming Techniques\nCourse Description:\nThis course provides students with specialized knowledge in data structures and algorithms used\nfor developing computer programs. Students are able to analyse and describe algorithms using\npseudocodes as well as develop the algorithms on a computer using C/C++ programming\nlanguage. Furthermore, this course"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 9,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0020",
+      "start": 707,
+      "end": 1298,
+      "text": "well as develop the algorithms on a computer using C/C++ programming\nlanguage. Furthermore, this course also provides students with the ability to apply data structures\nand algorithms to solve real-world problems. Besides, students can work in groups and develop\ntheir presentation skills through seminars.\nTextbooks:\n1) Kruse, R. L. Data structures and Program Design in C++. Prentice-Hall Inc., 1999.\nReferences:\n1) Lê Văn Vinh. Giáo Trình Cấu Trúc Dữ Liệu Và Giải Thuật. NXB Đại Học Quốc Gia TP. Hồ\nChí Minh, 2013.\n2) Nguyễn Hồng Chương. Cấu Trúc Dữ Liệu – Ứng Dụng Và Cài Đặt Bằng C. NXB"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 9,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0021",
+      "start": 1235,
+      "end": 1817,
+      "text": "Hồng Chương. Cấu Trúc Dữ Liệu – Ứng Dụng Và Cài Đặt Bằng C. NXB TP HCM,\n2005.\n3) Trần Hạnh Nhi. Nhập Môn Cấu Trúc Dữ Liệu Và Giải Thuật. Đại Học Khoa Học Tự Nhiên\nTP. HCM, 2000.\nObject-Oriented Programming Credits: 3\nPrerequisites: Introduction to programming\nCourse Description:\nObject-oriented programming (OOP) is a programming paradigm based on the concept of\n\"objects\", which may contain data, in the form of fields, often known as attributes; and code, in\nthe form of procedures, often known as methods. A feature of objects is that an object's procedures\ncan access and often"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 9,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0022",
+      "start": 1733,
+      "end": 2380,
+      "text": "as methods. A feature of objects is that an object's procedures\ncan access and often modify the data fields of the object with which they are associated (objects\nhave a notion of \"this\" or \"self\"). In OOP, computer programs are designed by making them out\nof objects that interact with one another.\nThis course provides students with specialized knowledge in OOP used for developing application\nprograms. Students are able to write and run programs using C++/C#/Java/Python programming\nlanguage or JavaScript. Furthermore, this course also provides students with the ability to apply\nOOP to solve real-world problems. Besides, students can develop"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 9,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0023",
+      "start": 2282,
+      "end": 2447,
+      "text": "students with the ability to apply\nOOP to solve real-world problems. Besides, students can develop their teamwork and presentation\nskills through seminars.\nTextbook:"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 10,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0024",
+      "start": 0,
+      "end": 765,
+      "text": "1) Harwani, B. M. Learning Object-Oriented Programming in C# 5.0. Cengage Learning PTR,\n2015.\nReferences:\n1) Chiarelli, Andrea. Mastering JavaScript Object-Oriented Programming. 2nd ed., Packt\nPublishing Limited, 2016.\n2) Lafore, Robert. Object-Oriented Programming in C++. 4th ed., SAMS Publishing, 2002.\n3) Phillips, Dusty. Python 3 Object-Oriented Programming. 1st ed., Packt Publishing Limited,\n2015.\n4) Skrien, Dale. Object-Oriented Design Using Java. 1st ed., McGraw-Hill Companies Inc., 2009.\nInformation Security Credits: 3\nPrerequisites: None\nCourse Description:\nThis course provides students with a consideration of security problems in computing. Topics\ninclude: (1) Foundations: security mindset, essential concepts (Policy, CIA, etc.); (2) Software and"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 10,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0025",
+      "start": 647,
+      "end": 1444,
+      "text": "computing. Topics\ninclude: (1) Foundations: security mindset, essential concepts (Policy, CIA, etc.); (2) Software and\nOS security: vulnerabilities and protections, malware analysis; (3) Practical cryptography:\nencryption, authentication, hashing, symmetric and asymmetric crypto; (4) Networks: protocols,\nattacks and countermeasures\nMain textbook:\n1) William Stallings and Lawrie Brown (2014), Computer Security, Principles and Practice,\nThird Edition ISBN-10: 0-133-77392-2\n2) Wenliang Du (2017), Computer security a hands-on approach, ISBN-10: 154836794X\nReferences:\n1) Mark Stamp (2011), Information Security, Principle and Practices, 2nd Edition, Wiley Inc.\nPublication\n2) W. Stallings (2011), Cryptography and Network Security - Principles and Practices, 5th\nEdition, Pearson.\n3) Matt Bishop"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 10,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0026",
+      "start": 1338,
+      "end": 2039,
+      "text": "(2011), Cryptography and Network Security - Principles and Practices, 5th\nEdition, Pearson.\n3) Matt Bishop (2004), Introduction to Computer Security, Prentice Hall, ISBN 0-321247442\nWeb Programming Credits: 3\nPrerequisites: Introduction to programming\nCourse Description:\nThis course provides students with fundamental knowledge used to develop web applications\nbased on Servlet and JSP technology. The main contents include (1) Servlet; (2) JSP and JSTL\n(JSP Standard Tag Library - a collection of useful JSP tags that encapsulate core functionality\ncommon to many JSP applications); (3) JDBC; (4) some front-end technologies such as JavaScript\nand JQuery.\nTextbooks:\n1) Hall, Marty, and Larry Brown."
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 10,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0027",
+      "start": 1937,
+      "end": 2090,
+      "text": "some front-end technologies such as JavaScript\nand JQuery.\nTextbooks:\n1) Hall, Marty, and Larry Brown. Core Servlets & JSP. 2nd ed., Prentice Hall, 2003."
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 11,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0028",
+      "start": 0,
+      "end": 726,
+      "text": "References:\n1) Basham, Bryan, Kathy Sierra, and Bert Bates. Headfirst Servlets and JSP. 2nd ed., O'Reilly\nMedia, 2008.\n2) Murach, Joel, and Michael Urban. Murach's Java Servlets and JSP. 3rd ed., Murach, 2014.\nWindows Programming Credits: 3\nPrerequisites: Introduction to programming, OOP, DBMS\nCourse Description:\nThis course provides students with specialized knowledge and methods in programming on\nWindows systems. Students are also provided with the fundamentals of ADO.NET to work with\ndifferent database management systems. Furthermore, students are able to develop different\napplications using .NET technologies, including windows form controls, graphics controls, LINQ\nto SQL, Entity framework, Microsoft report. This"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 11,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0029",
+      "start": 607,
+      "end": 1320,
+      "text": "technologies, including windows form controls, graphics controls, LINQ\nto SQL, Entity framework, Microsoft report. This course also provides students with the ability to\napply .NET technologies to solve real-world problems. Besides, students can work in groups and\ndevelop their presentation skills through seminars.\nTextbooks:\n1) Brown, Erik. Windows Form Programming with C Sharp. Manning, 2002.\n2) Sells, Chris. Windows Form Programming in C Sharp. Addison-Wesley Professional, 2003.\n3) Troelsen, Andrew. C# 5.0 and the .NET 4.5 Framework. Apress, 2012.\nSoftware Engineering Credits: 3\nPrerequisites:\nCourse Description:\nThis course aims to provide knowledge and skills related to software engineering, such as"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 11,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0030",
+      "start": 1218,
+      "end": 1975,
+      "text": "Description:\nThis course aims to provide knowledge and skills related to software engineering, such as receiving\nrequests, modelling the requirement, analysing the requirements, designing the requirements,\nbuilding software and testing software.\nTextbooks:\n1) Roger S. Pressman. Software Engineering. Education Publisher, 2001.\nReferences:\n1) Brooks, Frederick P. The Mythical Man-Month: Essays on Software Engineering. 20th\nAnniversary Edition, Addison-Wesley, 1995.\n2) Dương Anh Đức. Object-Oriented Analysis and Design with UML. Statistical Publisher, 2002.\n3) Larman, Craig. Applying UML and Pattern. Prentice Hall, 1998.\n4) Nguyễn Minh Đạo. Education Publisher. FIT - HCMUTE, 2004.\n5) Pressman, Roger S. Software Engineering: A Practitioner's Approach."
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 11,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0031",
+      "start": 1864,
+      "end": 2139,
+      "text": "Education Publisher. FIT - HCMUTE, 2004.\n5) Pressman, Roger S. Software Engineering: A Practitioner's Approach. 4th ed., McGraw-Hill,\n1997.\n6) Sommerville, Ian. Software Engineering. 9th ed., Addison-Wesley, 2011.\nObject-Oriented Software Design Credits: 3\nPrerequisites: OOP"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 12,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0032",
+      "start": 0,
+      "end": 681,
+      "text": "Course Description:\nThis course provides students with fundamental knowledge about software analysis and design\nusing object-oriented techniques, Unified Modelling Language (UML) and UML tools, as well as\ndesign patterns and their applications in software development. By the end of the course, students\nwill be equipped with analysis and design skills, such as the ability to use UML tools to create\nsoftware design components and the ability to apply appropriate design patterns in various\nsituations to improve software resilience and extensibility. Moreover, soft skills such as teamwork\nand public presentation are also developed during the course.\nTextbooks:\n1) Gamma, E., et"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 12,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0033",
+      "start": 583,
+      "end": 1331,
+      "text": "teamwork\nand public presentation are also developed during the course.\nTextbooks:\n1) Gamma, E., et al. Design Patterns - Elements of Reusable Object-Oriented Software. Addison-\nWesley, 2005.\n2) Hamilton, Kim, and Russell Miles. Learning UML 2.0. O’Reilly, 2006.\nReferences:\n1) Cooper, James W. The Design Patterns Java Companion. Addison-Wesley, 1998.\n2) Horstmann, Cay. Object-Oriented Design & Patterns. 2nd ed., John Wiley & Sons, 2006.\n3) Larman, Craig. Applying UML and Patterns: An Introduction to Object-Oriented Analysis and\nDesign and Iterative Development. Pearson, 2008.\n4) http://www.omg.org/spec/UML/2.3/\nSoftware Testing Credits: 3\nPrerequisites: Software Engineering\nCourse Description:\nThis course provides students with specialized"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 12,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0034",
+      "start": 1201,
+      "end": 1956,
+      "text": "Software Testing Credits: 3\nPrerequisites: Software Engineering\nCourse Description:\nThis course provides students with specialized knowledge in software development life cycles,\nsoftware development models, software testing, software testing processes, fundamental designing\nand implementing testing techniques. After finishing the course, students will be able to understand\nterms, definitions, and concepts in software testing and they will be able to apply knowledge to\ndesign, execute, analyse and evaluate software quality. Besides that, students will have the\nopportunity to do practical work using bug management tools and automation testing tools.\nTextbooks:\n1) Ammann, Paul, and Jeff Offutt. Introduction to Software Testing. Cambridge University"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 12,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0035",
+      "start": 1842,
+      "end": 2389,
+      "text": "testing tools.\nTextbooks:\n1) Ammann, Paul, and Jeff Offutt. Introduction to Software Testing. Cambridge University Press,\n2008.\nReferences:\n1) Dustin, Elfriede. Effective Software Testing: 50 Specific Ways to Improve Your Testing. Wiley\nPublishing, 2002.\n2) Myers, Glenford J. The Art of Software Testing. John Wiley & Sons, 2004.\n3) Nguyen, Hung Q. Testing Application on the Web: Testing Planning for Mobile and Internet-\nBased System. Wiley Publishing, 2003.\nModern Technologies on Software Engineering Credits: 3\nPrerequisites: Web programming"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 13,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0036",
+      "start": 0,
+      "end": 649,
+      "text": "Course Description:\nThis course provides students with the ability to build an application using the MEAN stack by\nwriting as little code as possible and taking a high-level view of the key components along the\nway. The students will use as many abstractions and templates as possible.\nMEAN is an acronym for the four main technologies (1) MongoDB: A non-relational database;\n(2) ExpressJS: A node framework that has powerful middleware features; (3) AngularJS: A\nfrontend JavaScript library created and maintained by Google that is used to create single-page\napplications; (4) Node.JS: A server-side JavaScript environment based on V8.\nTextbook:\n1)"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 13,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0037",
+      "start": 538,
+      "end": 1295,
+      "text": "to create single-page\napplications; (4) Node.JS: A server-side JavaScript environment based on V8.\nTextbook:\n1) Holmes, Simon. Getting MEAN with Mongo, Express, Angular, and Node. Manning\nPublications Co., 2016.\nReferences:\n1) Haviv, Amos Q. MEAN Web Development. Packt Publishing, 2014.\nProgramming for Mobile Devices Credits: 3\nPrerequisites: Web programming\nCourse Description:\nThis course provides students with fundamentals used to develop Android Applications. The main\ncontents include Java concepts, Android Platform concepts, Android Application Structures,\nAndroid Libraries, and Android User Interface Design. After finishing this course, students will\nbe able to analyse, design and choose appropriate libraries for developing full-stack Android"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 13,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0038",
+      "start": 1188,
+      "end": 1908,
+      "text": "students will\nbe able to analyse, design and choose appropriate libraries for developing full-stack Android\nApplications.\nTextbooks:\n1) Darwin, Ian F. Android Cookbook. O’Reilly Media, 2012.\n2) Lee, Wei-Meng. Beginning Android Development. Wrox, 2012.\nReferences:\n1) Lee, Wei-Meng. Beginning Android Development. Wrox, 2012.\nWeb Security Credits: 3\nPrerequisites: Information security, Web programming\nCourse Description:\nThis course provides students with knowledge about the major risks and basic popular attacking\ntypes into Web applications. This course also presents some defending methods against such types\nof attacks. The course also equips students with the knowledge and the ability to identify threats\nand use"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 13,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0039",
+      "start": 1818,
+      "end": 2200,
+      "text": "course also equips students with the knowledge and the ability to identify threats\nand use appropriate tools and techniques to build a safe web application and protect it from attacks.\nTextbooks:\n1) Bryan, S., and Vincent, L. Web Application Security – A Beginner’s Guide. McGraw Hill,\n2012.\n2) Ryan, B. Web Application Defender’s Cookbook. Wiley Publishing, Inc., 2013.\nReferences:"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 14,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0040",
+      "start": 0,
+      "end": 742,
+      "text": "1) Stuttard, Dafydd, and Marcus Pinto. The Web Application Hacker’s Handbook. Wiley, 2011.\n2) OWASP Top 10 - 2013.\nSoftware Project Management Credits: 3\nPrerequisites:none\nCourse Description:\nThis course provides students with basic terminology in information technology project\nmanagement, especially software project management. The course focuses on major knowledge\nareas involved in the software management process, including project planning, scope\nmanagement, requirement and change management, time and cost management, risk and human\nresource management. In this course, students are also equipped with basic skills in project\nplanning and various project management activities.\nTextbooks:\n1) Project Management Institute. A Guide to"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 14,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0041",
+      "start": 628,
+      "end": 1356,
+      "text": "project\nplanning and various project management activities.\nTextbooks:\n1) Project Management Institute. A Guide to Project Management Body of Knowledge 5th ed.,\nPMI, 2013.\nReferences:\n1) Chemuturi, Murali K., and Thomas M. Cagley Jr. Software Project Management: Best\nPractices, Tools, and Techniques. J. Ross Publishing, 2010.\n2) Hughes, Bob, and Mile Cotterell. Software Project Management. 5th ed., McGraw-Hill, 2009.\n3) Jalote, Pankaj. Software Project Management in Practice. Addison-Wesley, 2002.\nAdvanced Programming for Mobile Devices Credits: 3\nPrerequisites: Mobile programming\nCourse Description:\nIonic teaches web developers how to build cross-platform mobile apps for phones and tablets on\niOS and Android. Students"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 14,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0042",
+      "start": 1265,
+      "end": 1967,
+      "text": "how to build cross-platform mobile apps for phones and tablets on\niOS and Android. Students will learn how to extend their web development skills to build\napplications that are indistinguishable from native iOS or Android projects.\nTextbooks:\n1) Ravulavaru, Arvind. Learning Ionic. Packt Publishing, 2015.\nReferences:\n1) Bohner, Michael. Building Mobile Apps with Ionic Framework. Michael Bohner, 2015.\n2) Wilken, Jeremy. Ionic in Action. Manning Publications Co, 2016.\nDatabase Systems Credits: 3\nPrerequisites: Database\nCourse Description:\nThis course covers the fundamentals of database architectures and database systems, focusing on\nbasics such as the data model, relational algebra, SQL and query"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 14,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0043",
+      "start": 1873,
+      "end": 2189,
+      "text": "database systems, focusing on\nbasics such as the data model, relational algebra, SQL and query optimization. The course also\nfeatures database design and relational design principles based on dependencies and normal forms.\nIt is designed for undergraduate students; no prior database experience is assumed.\nTextbook:"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 15,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0044",
+      "start": 0,
+      "end": 734,
+      "text": "1) Elmasri, Ramez, and Shamkant Navathe. Fundamentals of Database System. 7th ed., Texas,\nAddison-Wesley, 2015.\nReferences:\n1) Garcia-Molina, H., J. D. Ullman, and J. Widom. Database Systems - The Complete Book. 2nd\ned., New Jersey, Pearson Prentice Hall, 2008.\n2) Silberschatz, A., H. Korth, and S. Sudarshan. Database System Concepts. 6th ed., New York,\nMcGraw-Hill, 2010.\nDatabase Management Systems Credits: 3\nPrerequisites: Database\nCourse Description:\nThis course covers the fundamentals of database management systems, database programming,\nand principles of database administration. This course emphasizes database concepts,\ndevelopments, use and management in two main sections: database concepts and practice. The\nrelational"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 15,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0045",
+      "start": 623,
+      "end": 1399,
+      "text": "concepts,\ndevelopments, use and management in two main sections: database concepts and practice. The\nrelational database management system is the main focus of the course alongside the practical\ndesign of databases and developing database applications.\nTextbooks:\n1) Ramakrishnan, Raghu, and Johannes Gehrke. Database Management Systems. 3rd ed.,\nMcGraw Hill, 2003.\n2) Tutorials Point, Database Management System, www.tutorialspoint.com, 2015.\n3) https://docs.microsoft.com/en-us/sql/t-sql/statements/statements\nReferences:\n1) Elmasri, Ramez, and Shamkant Navathe. Fundamentals of Database System. 7th ed., Texas,\nAddison-Wesley, 2015.\n2) Garcia-Molina, H., J. D. Ullman, and J. Widom. Database Systems - The Complete Book. 2nd\ned., New Jersey, Pearson Prentice Hall, 2008.\n3)"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 15,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0046",
+      "start": 1309,
+      "end": 1998,
+      "text": "Database Systems - The Complete Book. 2nd\ned., New Jersey, Pearson Prentice Hall, 2008.\n3) Silberschatz, A., H. Korth, and S. Sudarshan. Database System Concepts. 6th ed., New York,\nMcGraw-Hill, 2010.\nData Warehouse Credits: 3\nPrerequisites: Database systems\nCourse Description:\nThis course provides students with basic knowledge of the data warehouse. In this course, the\nlearners will learn the basic concepts of data warehouse, data warehouse architecture, and\nmultidimensional models. They will gain hands-on experience in data warehouse design and use\nopen source products for manipulating pivot tables and creating data integration workflows.\nBesides, students will also learn how to"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 15,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0047",
+      "start": 1891,
+      "end": 2245,
+      "text": "manipulating pivot tables and creating data integration workflows.\nBesides, students will also learn how to use analytical elements of SQL supported by relational\ndatabase management systems for answering business intelligence questions.\nTextbooks:\n1) Jensen, Christian S., et al. Multidimensional Databases and Data Warehousing. Morgan &\nClaypool, 2010."
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 16,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0048",
+      "start": 0,
+      "end": 704,
+      "text": "2) Lane, Paul, et al. Oracle Database Data Warehousing Guide. 12c Release 1 (12.1), Oracle,\n2014.\nReferences:\n1) Casters, Matt, et al. Pentaho Kettle Solutions: Building Open Source ETL Solutions with\nPentaho Data Integration. Wiley, 2010.\n2) Elmasri, Ramez, and Shamkant Navathe. Fundamentals of Database Systems. 6th ed., Addison-\nWesley, 2011.\n3) Kimball, Ralph, and Margy Ross. The Data Warehouse Toolkit: The Definitive Guide to\nDimensional Modeling. 3rd ed., Wiley, 2013.\n4) Microsoft. SQL Server 2012 Tutorials: Analysis Services - Multidimensional Modeling. SQL\nServer 2012 Books Online, 2012.\nInformation Retrieval Credits: 3\nPrerequisites: None\nCourse Description:\nThis course provides students"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 16,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0049",
+      "start": 582,
+      "end": 1308,
+      "text": "Books Online, 2012.\nInformation Retrieval Credits: 3\nPrerequisites: None\nCourse Description:\nThis course provides students with basic knowledge in the field of information retrieval. It aims to\nhelp students understand how an information retrieval system (search engine) works and how to\nbuild an information retrieval system, especially a text retrieval system. It includes basic\ntechniques used in text retrieval systems: (1) The general architecture of an information retrieval\nsystem; (2) Text pre-processing and indexing; (3) Important information retrieval models: vector\nspace models, probabilistic models, language models; (4) Methods to evaluate the accuracy of an\ninformation retrieval system; (5) Relevance feedback"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 16,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0050",
+      "start": 1205,
+      "end": 1930,
+      "text": "models; (4) Methods to evaluate the accuracy of an\ninformation retrieval system; (5) Relevance feedback and query expansion techniques; (6) The\nmechanism in which a web search engine works and links analysis algorithms.\nTextbooks:\n1) Manning, Christopher D., et al. Introduction to Information Retrieval. Cambridge University\nPress, 2008.\n2) Zhai, ChengXiang, and Sean Massung. Text Data Management and Analysis: A Practical\nIntroduction to Information Retrieval and Text Mining. ACM Books, 2016.\nReferences:\n1) Baeza-Yates, Ricardo A., and Berthier A. Ribeiro-Neto. Modern Information Retrieval. 2nd\ned., Addison-Wesley, 2010.\n2) Büttcher, Stefan, and Charles L. A. Clarke, Information Retrieval: Implementing and\nEvaluating"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 16,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0051",
+      "start": 1811,
+      "end": 2293,
+      "text": "Addison-Wesley, 2010.\n2) Büttcher, Stefan, and Charles L. A. Clarke, Information Retrieval: Implementing and\nEvaluating Search Engines. 2010.\n3) Croft, Bruce, et al. Search Engine: Information Retrieval in Practice. Pearson, 2009.\nData Mining Credits: 3\nPrerequisites: None\nCourse Description:\nThe course will cover various issues such as fundamental data mining concepts, algorithms, and\ncomputational paradigms. These algorithms and computational paradigms allow computers to find"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 17,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0052",
+      "start": 0,
+      "end": 715,
+      "text": "patterns and regularities in databases and generally improve their performance through interactions\nwith data. Data mining is currently regarded as the key element of a more general process called\nknowledge discovery that deals with extracting useful knowledge from raw data. The knowledge\ndiscovery process includes data selection, cleaning, coding, using different statistical and machine\nlearning techniques, and visualization of the generated structures.\nTextbook:\n1) Han, Jiawei. Data Mining: Concepts and Techniques. 3rd ed., Morgan Kaufmann, 2011.\nReferences:\n1) Kantardzic, Mehmed. Data Mining: Concepts, Models, Methods, and Algorithms. John Wiley\n& Sons, 2003.\n2) Larose, Daniel T. Data Mining Methods and"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 17,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0053",
+      "start": 630,
+      "end": 1285,
+      "text": "and Algorithms. John Wiley\n& Sons, 2003.\n2) Larose, Daniel T. Data Mining Methods and Models. John Wiley & Sons, 2006.\n3) Wu, X., et al. “Top 10 Algorithms in Data Mining”. Knowl Inf Syst 14, 1–37, 2008.\nInformation Systems Analysis and Design Credits: 3\nPrerequisites: None\nCourse Description:\nSystem analysis and design deals with planning the development of information systems through\nunderstanding and specifying in detail what a system should do and how the components of the\nsystem should be implemented and work together. This course provides the concepts, skills,\nmethodologies, techniques, tools, and perspectives essential for systems analysts."
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 17,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0054",
+      "start": 1160,
+      "end": 1864,
+      "text": "This course provides the concepts, skills,\nmethodologies, techniques, tools, and perspectives essential for systems analysts. It emphasizes\nthe development of information systems based on object-oriented analysis and design methods.\nStudents are required to go through the steps of the systems analysis and design process to solve\nreal-life problems.\nTextbook:\n1) Solms, Fritz. Object-Oriented Analysis and Design using UML. Solms Training, Consulting\nand Development (STCD), 2012.\nReferences:\n1) Bennett, S., S. McRobb, and R. Farmer. Object-Oriented Systems Analysis And Design Using\nUML. 4th ed., McGraw Hill, 2010.\n2) Booch, G., I. Jacobson, and J. Rumbaugh. The Unified Modeling Language for Object-"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 17,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0055",
+      "start": 1773,
+      "end": 2450,
+      "text": "2010.\n2) Booch, G., I. Jacobson, and J. Rumbaugh. The Unified Modeling Language for Object-\nOriented Development. Documentation set, version 1.0, Rational Software Corporation, 1997.\n3) Dennis, A., B. H. Wixom, and D. Tegarden. Systems Analysis and Design with UML Version\n2.0. John Wiley & Sons, 2005.\nDatabase Security Credits: 3\nPrerequisites: Database system, Information Security\nCourse Description:\nThis course provides fundamental knowledge about data and database security. It also presents\nmodels as well as basic approaches and methods to implement database security: data encryption,\naccess control, etc. By the end of this course, students will be able to implement"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 17,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0056",
+      "start": 2368,
+      "end": 2459,
+      "text": "access control, etc. By the end of this course, students will be able to implement security"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 18,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0057",
+      "start": 0,
+      "end": 720,
+      "text": "mechanisms in database management systems. Moreover, the course offers students the\nopportunity to develop soft skills such as teamwork and public presentation.\nTextbooks:\n1) Ben-Natan, Ron. Implementing Database Security, and Auditing. Elsevier, 2005.\n2) Bishop, Matt. Computer Security: Art and Science. Addison-Wesley, 2002.\nReferences:\n1) Afyouni, Sam. Database Security and Auditing: Protecting Data Integrity and Accessibility.\nBoston, Course Technology Press, 2005.\n2) Ben-Natan, Ron. How To Secure and Audit Oracle 10g & 11g. CRC Press, 2009.\n3) Bertino, Elisa, Gabriel Ghinita, and Ashish Kamra. Access Control for Databases: Concepts\nand Systems. Now Publishers, 2011.\n4) Clarke, Justin. SQL Injection Attacks,"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 18,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0058",
+      "start": 612,
+      "end": 1332,
+      "text": "Control for Databases: Concepts\nand Systems. Now Publishers, 2011.\n4) Clarke, Justin. SQL Injection Attacks, and Defense. Syngress, 2012.\n5) Gertz, Michael, and Sushil Jajodia. Handbook of Database Security: Applications and Trends.\nSpringer, 2009.\n6) Walters, R., and G. Fritchey. Beginning SQL Server 2012 Administration. Apress, 2012.\nComputer Architecture and Assembly Languages Credits: 3\nPrerequisites: None\nCourse Description:\nThis course provides students with basic knowledge in computer architecture and those attributes\nthat have a direct impact on the logical execution of a program, the operational units and their\ninterconnection that realize the architectural specifications. The students also get to know"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 18,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0059",
+      "start": 1224,
+      "end": 1959,
+      "text": "units and their\ninterconnection that realize the architectural specifications. The students also get to know x86\nprocessor organization, instruction set, memory segmentation, addressing modes, how to assemble\na program with assembly language and debug low-level language program.\nTextbooks:\n1) Stallings, William. Computer Organization and Architecture. 9th ed., Pearson Education,\nPrentice-Hall, 2013.\nReferences:\n1) Nguyễn Đăng Quang. Computer Organization and Architecture lecture notes. 2015.\n2) Đinh Công Đoan. Bài Giảng Cấu Trúc Máy Tính Và Hợp Ngữ. Khoa CNTT Trường, ĐH.\nSPKT Tp. HCM, 2008.\nOperating Systems Credits: 3\nPrerequisites: Computer Architecture and Assembly language\nCourse Description:\nThis course provides students"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 18,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0060",
+      "start": 1832,
+      "end": 2351,
+      "text": "Systems Credits: 3\nPrerequisites: Computer Architecture and Assembly language\nCourse Description:\nThis course provides students with basic knowledge of the operating system, including the general\nmodel, structure, functions, basic components of the operating system, and basic principles for\nbuilding operating systems. The students also get to know the structure and application of basic\nprinciples in specific operating systems, as well as research and simulate OS device drivers through\nsystem programming.\nTextbook:"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 19,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0061",
+      "start": 0,
+      "end": 757,
+      "text": "1) Silberschatz, Abraham, Peter Baer Galvin, and Greg Gagne. Operating System Concepts.6th\ned., Wiley, 2001.\nReferences:\n1) Stallings, William. Operating Systems: Internals and Design Principles. 8th ed., Pearson, 2014.\nNetworking Essentials Credits: 3\nPrerequisites: None\nCourse Description:\nThis course provides students with knowledge of basic network fundamentals, network\ntopologies, networking operating systems, and common network protocols. This course also\nprovides knowledge and skills related to network administration for popular network operating\nsystems such as Windows OS and Linux OS.\nReferences:\n1) Bresnahan, Christin, and Richard Blum. LPIC-2 Linux Professional Institute Certification\nStudy Guide. 2nd ed., Sybex, 2016.\n2) Odom, Wendell."
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 19,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0062",
+      "start": 649,
+      "end": 1366,
+      "text": "Blum. LPIC-2 Linux Professional Institute Certification\nStudy Guide. 2nd ed., Sybex, 2016.\n2) Odom, Wendell. CCENT/CCNA ICND1 – Official Cert Guide. Cisco Press, 2016.\n3) Odom, Wendell. CCNA Routing and Switching – Official Cert Guide. Cisco Press, 2016.\n4) Smith, Roderick W. LPIC-1 Linux Professional Institute Certification Study Guide. 3rd ed.,\nSybex, 2013.\n5) Thomas, Orin. Training Guide: Administering Windows Server 2012 R2. Microsoft Press,\n2014.\n6) Tulloch, Mitch. Training Guide: Installing and Configuring Windows Server 2012 R2.\nMicrosoft Press, 2014.\nData Communications Credits: 3\nPrerequisites: Networking Essentials\nCourse Description:\nThis course will explore the various types of data communication"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 19,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0063",
+      "start": 1245,
+      "end": 2017,
+      "text": "Prerequisites: Networking Essentials\nCourse Description:\nThis course will explore the various types of data communication systems, networks, and\napplications. Concept and terminologies like computer networks, layer architecture (OSI, TCP/IP),\nnetwork hardware, network software, standardization, network medium, and IP addressing will be\nexplored. The practical aspect will deal with building small to medium level networks including\nCabling, Configuring TCP/IP, Peer to Peer networking, and sharing resources.\nTextbooks:\n1) Forouzan, Behrouz A. Data Communication and Networking. 5th ed., McGraw Hill\nInternational Edition, 2012.\nReferences:\n1) Halsall, Fred. Data Communications, Computer Networks and Open Systems. 4th ed., Addison-\nWesley, 1995.\n2) Stallings, William."
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 19,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0064",
+      "start": 1906,
+      "end": 2124,
+      "text": "Data Communications, Computer Networks and Open Systems. 4th ed., Addison-\nWesley, 1995.\n2) Stallings, William. Data and Computer Communications. 10th ed., Prentice Hall, 2014.\nAdvanced Networking Technology Credits: 3"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 20,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0065",
+      "start": 0,
+      "end": 708,
+      "text": "Prerequisites: Networking Essentials\nCourse Description:\nThis course provides students with knowledge in the routing technologies, characteristics of\nrouting protocols, VLANs, VTP, STP, Inter-VLAN routing, ACL, NAT, WAN. Moreover, this\ncourse provides students with an understanding of the core issues and awareness of proposed\nsolutions so they can actively follow and participate in the development of network technologies.\nThis course also offers students the opportunity to develop soft skills such as teamwork and public\npresentation\nReferences:\n1) Odom, Wendell. CCENT/CCNA ICND1 – Official Cert Guide. Cisco Press, 2016.\n2) Odom, Wendell. CCNA Routing and Switching – Official Cert Guide. Cisco Press,"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 20,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0066",
+      "start": 615,
+      "end": 1341,
+      "text": "Press, 2016.\n2) Odom, Wendell. CCNA Routing and Switching – Official Cert Guide. Cisco Press, 2016.\nUnix Operating System Credits: 3\nPrerequisites: Networking essentials\nCourse Description:\nThis course is designed to give experienced Unix/Linux users the skills and knowledge needed to\nbe qualified system administrators. The students are introduced to specialized knowledge of the\nstructure, operations of the Unix/Linux file system, Shell programming skills, Unix/Linux system,\nand network services administration. The students will deal with and solve real-life problems in\nsetting up, writing scripts and administrating system/ network services on Unix/Linux operation\nsystem. The students will discuss the various aspects"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 20,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0067",
+      "start": 1224,
+      "end": 1943,
+      "text": "administrating system/ network services on Unix/Linux operation\nsystem. The students will discuss the various aspects of the problem, various possible solutions,\nand try them all.\nTextbooks:\n1) Nguyen Thi Thanh Van. Unix Network Operation System. 2008.\nReferences:\n1) Glass, Graham, and King Ables. Linux for Programmers and Users. Prentice Hall, 2006.\n2) Nemeth, Evi, et al. UNIX and Linux System Administration Handbook. 4th ed., Pearson\nEducation Inc., 2010.\n3) Smith, Roderick W. LPIC-1: Linux Professional Institute Certiﬁcation Study Guide. 3rd ed.,\nSYBEX Inc., 2013.\nComputer Networks Design Credits: 3\nPrerequisites: Networking Essentials, Advanced Networking Technology\nCourse Description:\nThis course provides"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 20,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0068",
+      "start": 1807,
+      "end": 2377,
+      "text": "Networks Design Credits: 3\nPrerequisites: Networking Essentials, Advanced Networking Technology\nCourse Description:\nThis course provides students with knowledge in network design processes and phases; designing\nnetworks with 3 class models; designing Local Area Network (LAN), Wireless LAN (WLAN),\nWide Area Network (WAN); designing with High availability and Load balancing.\nReferences:\n1) Bruno, Anthony. CCDA Official Cert Guide. Cisco Press, 2016.\n2) Wilkins, Sean. Designing for Cisco Internetwork Solutions (DESIGN). Cisco Press, 2011.\nNetworks Security Credits: 3"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 21,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0069",
+      "start": 0,
+      "end": 828,
+      "text": "Prerequisites: Networking Essentials, Information Security\nCourse Description:\nThis course provides students with knowledge in network security technologies, network security\nanalysis tools, Firewall, Intrusion Detection System/Intrusion Prevention System (IDS/IPS),\nSecurity Information and Event Management (SIEM).\nReferences:\n1) Chapman, Chris. Network Performance and Security. SynGress, 2016.\n2) Gibson, Darryl. CompTIA Security+: Get Certified Get Ahead. CompTIA, 2014.\n3) Maiwald, Eric. Fundamentals of Network Security. McGraw Hill, 2010.\n4) McNab, Chris. Network Security Assessment. 3rd ed., O’Reilly Media, 2016.\n5) Stallings, William. Network Security Essentials. 4th ed., Prentice Hall, 2011.\nNetworks Programming Credits: 3\nPrerequisites: Networking Essentials, Introduction to programming\nCourse Description:\nThis"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 21,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0070",
+      "start": 694,
+      "end": 1405,
+      "text": "Hall, 2011.\nNetworks Programming Credits: 3\nPrerequisites: Networking Essentials, Introduction to programming\nCourse Description:\nThis course is designed to provide knowledge and skills in the analysis and design of computer\nnetworks by focusing on network programming. Through this course, students are equipped with\nbasic knowledge about the Socket API library on Windows, object classes in System.NET or\njava.net. Students can build data transmission applications at the Network layer with UDP, TCP,\nICMP protocols and distributed applications using RMI. They can also apply knowledge of the\ncourse to program network management applications.\nTextbooks:\n1) Blum, Richard. C# Network Programming. SYBEX, 2003."
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 21,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0071",
+      "start": 1289,
+      "end": 2060,
+      "text": "course to program network management applications.\nTextbooks:\n1) Blum, Richard. C# Network Programming. SYBEX, 2003.\n2) Harold, Elliotte Rusty. Java Network Programming. 4th ed., O’Reilly Media Inc., 2014.\nEmbedded Systems Credits: 3\nPrerequisites: Computer Architecture\nCourse Description:\nThis course provides students with basic knowledge of embedded systems, including the basic\nconcepts of embedded systems, the properties of embedded applications; basic components of an\nembedded system; embedded system design process; ARM microcontroller; ARM instruction set;\nC programming language for embedded systems; and embedded programming for arm\nmicrocontroller.\nTextbooks:\n1) Crowley, Patrick, and Peter Barry. Modern Embedded Computing – Designing Connected,\nPervasive,"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 21,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0072",
+      "start": 1935,
+      "end": 2388,
+      "text": "microcontroller.\nTextbooks:\n1) Crowley, Patrick, and Peter Barry. Modern Embedded Computing – Designing Connected,\nPervasive, Media-Rich Systems. Morgan Kaufmann Publishers, Inc., 2012.\n2) Lee, Edward A., and Sanjit A. Seshia. Introduction to Embedded Systems – A Cyber-Physical\nSystems Approach. MIT Press, 2014.\nReferences:\n1) Vahid, Frank, and Tony Givargis. Embedded System Design: A Unified Hardware/Software\nApproach. John Wiley & Sons Inc., 2002."
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 22,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0073",
+      "start": 0,
+      "end": 795,
+      "text": "2) Valvano, Jonathan W. Embedded Systems: Introduction to Arm®. Cortex(TM)-M\nMicrocontrollers (Volume 1). 5th ed., CreateSpace Independent Publishing Platform, 2012.\n3) Valvano, Jonathan W. Embedded Systems: Real-Time Interfacing to Arm®. Cortex™-M\nMicrocontroller. 2nd ed., CreateSpace Independent Publishing Platform, 2012.\n4) Yiu, Joseph. The Definitive Guide to the ARM Cortex-M3. Elsevier Newnes, 2007.\nNetwork Monitoring Systems Credits: 3\nPrerequisites: Networking Essentials, Advanced Networking\nCourse Description:\nThis course provides students with knowledge of the components of a network monitoring system;\nknowledge of implementing a network monitoring system, network monitoring protocols, network\nmonitoring tools, and alert systems.\nReferences:\n1) Bejtlich, Richard. The Practice"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 22,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0074",
+      "start": 674,
+      "end": 1435,
+      "text": "network monitoring protocols, network\nmonitoring tools, and alert systems.\nReferences:\n1) Bejtlich, Richard. The Practice of Network Security Monitoring. No Starch Press, 2013.\n2) Kundu, Dinangkur, and S. M. Ibrahim Lavlu. Cacti 0.8 Network Monitoring. Packt Publishing,\n2009.\n3) Olups, Rihards. Zabbix Network Monitoring. 2nd ed., Packt Publishing, 2016.\n4) Ryder, Tom. Nagios Core Administration Cookbook. 2nd ed., Packt Publishing, 2016.\nWireless Networks Credits: 3\nPrerequisites: Networking Essentials\nCourse Description:\nThis course provides students with basic knowledge in wireless and mobile networks, including\napplications, history of the wireless networks, future wireless network applications, features of\nwireless environment and signal modulation"
+    },
+    {
+      "doc": "9. INFORMATION TECHNOLOGY_K21.pdf",
+      "page": 22,
+      "version": "271e553529b69776a98d0bf0c061387dfc96dd89d02d8e85a5f03f71e3b938a0",
+      "method": "pdf",
+      "id": "K21-C0075",
+      "start": 1317,
+      "end": 1787,
+      "text": "of the wireless networks, future wireless network applications, features of\nwireless environment and signal modulation techniques, multi-access methods, cell phone\nnetworks, and wireless LAN.\nTextbooks:\n1) Schiller, Jochen H. Mobile Communication. 3rd ed., Prentice Hall, 2007.\nReferences:\n1) Rappaport, Theodore S. Wireless communications: Principle and practice. 2nd ed., Prentice\nHall.\n2) Stallings, William. Wireless Communications and Networks. Prentice Hall, 2005."
+    }
+  ]
+}
