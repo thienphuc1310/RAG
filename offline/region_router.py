@@ -1,7 +1,7 @@
 """Tag → handler → independently indexable units with provenance."""
 import re
 import unicodedata
-from layout_parser import crop, inside, optical, union
+from offline.layout_parser import crop, inside, optical, union
 
 
 def normalize(t):

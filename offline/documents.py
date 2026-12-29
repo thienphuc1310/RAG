@@ -5,7 +5,7 @@ import json
 from functools import lru_cache
 from pathlib import Path
 import numpy as np
-from models import encode, E5
+from shared.models import encode, E5
 
 
 def clean(text):
@@ -35,7 +35,7 @@ def pages(folder, ocr="auto", tables=False, layout=True, assets=None):
         with pymupdf.open(path) as pdf:
             for page in pdf:
                 if layout:
-                    from layout_parser import parse_page
+                    from offline.layout_parser import parse_page
                     sub = path.name+"-"+version[:10]
                     parsed = parse_page(page,ocr,assets/sub if assets else None,
                                         overrides.get(str(page.number+1),[]))
@@ -58,7 +58,7 @@ def pages(folder, ocr="auto", tables=False, layout=True, assets=None):
 
 def chunks(records, method="article", size=100, overlap=15, model=E5, raw=False):
     """Offsets refer to the selected text unit (region/row, or page in flat mode)."""
-    from region_router import units
+    from offline.region_router import units
     if not 0 <= overlap < size:
         raise ValueError("Cần 0 <= overlap < size")
     results = []

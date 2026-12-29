@@ -3,7 +3,7 @@ import argparse, hashlib, json, re, shutil, tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = 'corpus_snapshot.json'
 DATA = Path('data/fie')
 VARIANTS = ('fie','fie-flat')

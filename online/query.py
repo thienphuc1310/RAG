@@ -1,6 +1,6 @@
 """Query normalisation and course field selection."""
 import re, unicodedata
-from engine import clean, terms
+from shared.engine import clean, terms
 
 def norm(t):return ' '.join(clean(t).split())
 def key(t):return ' '.join(terms(t))

@@ -1,7 +1,7 @@
-from rag_answer import *
+from online.answer import *
 from pathlib import Path
 import json,hashlib
-p=Path('holdout80.json')
+p=Path('evaluation/holdout80.json')
 assert hashlib.sha256(p.read_bytes()).hexdigest()=='dc97f25b0b9ecade4dfeda319af5078ea9d542b7ac852e54a5f72ea7e2b5f7a5'
 out=Path(sys.argv[1]);out.mkdir(exist_ok=False)
 rag=Rag()

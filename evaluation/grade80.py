@@ -14,7 +14,7 @@ def supported(row,g,k):
         if k!='code' and f['value']==g['credit']+' tín chỉ' and re.search(r'\bcredit\s*s?\s*:\s*'+g['credit']+r'\b',f['text'],re.I):return True
     return False
 rows=[]
-for c in read('holdout80.json'):
+for c in read('evaluation/holdout80.json'):
     f=folder/(c['id']+'.json')
     if not f.exists():continue
     r=read(f);k=c['kind'];gs=c['gold']

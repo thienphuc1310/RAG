@@ -1,6 +1,6 @@
 """G1. Qwen đọc văn bản của các đoạn truy xuất, sau đó mới so với ô dữ liệu."""
-from g1 import Search,years,strip,folded,attribute,CREDIT,CODE,REFUSAL
-from models import QWEN,load
+from online.retrieval import Search,years,strip,folded,attribute,CREDIT,CODE,REFUSAL
+from shared.models import QWEN,load
 import torch,re,sys
 from time import perf_counter
 

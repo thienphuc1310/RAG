@@ -65,7 +65,7 @@ def native_lines(page):
 
 
 def optical(image):
-    from documents import reader
+    from offline.documents import reader
     if min(image.shape[:2])<5:
         return []
     result=[]
@@ -195,7 +195,7 @@ def parse(page, image, mode, overrides=()):
 
 def parse_page(page, mode, assets=None, overrides=()):
     import pymupdf
-    from region_router import route
+    from offline.region_router import route
     original=page.rotation
     try:
         page.set_rotation(0)

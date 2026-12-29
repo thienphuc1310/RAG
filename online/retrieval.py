@@ -1,12 +1,12 @@
-"""Tra cứu học phần theo khóa. Chạy từ thư mục chứa g1.py."""
+"""Tra cứu học phần theo khóa. Chạy từ thư mục gốc của dự án."""
 import re,sqlite3,json,sys
 from pathlib import Path
 from time import perf_counter
 import numpy as np
-from snapshot import verify
-from engine import restore,Engine,REFUSAL
-from models import encode,generate,CROSS
-from online import folded,extract,NAME,CODE,CREDIT,attribute,program_total
+from offline.snapshot import verify
+from shared.engine import restore,Engine,REFUSAL
+from shared.models import encode,generate,CROSS
+from online.query import folded,extract,NAME,CODE,CREDIT,attribute,program_total
 OUT=Path('trial-g1')
 BASE=Path('snapshots/G1/runs')
 def cohort(d):
@@ -41,7 +41,7 @@ def render(facts,use_llm):
         cite=f" [{f['source']}, tr. {f['page']}, {f['id']}]"
         body=prefix+' — '+val
         if use_llm:
-            from models import load,QWEN
+            from shared.models import load,QWEN
             config=load(QWEN,'llm')[1].generation_config
             config.temperature,config.top_p,config.top_k=1.,1.,50
             out,_=generate('Chỉ ghi lại chính xác một dòng sau, không giải thích.\n'+body)

@@ -4,8 +4,8 @@ import re
 import json
 from time import perf_counter
 import numpy as np
-from documents import clean, chunks
-from models import E5, CROSS, QWEN, encode, generate
+from offline.documents import clean, chunks
+from shared.models import E5, CROSS, QWEN, encode, generate
 
 
 def terms(text):

@@ -4,10 +4,10 @@ import shutil
 import tempfile
 from pathlib import Path
 import numpy as np
-from documents import pages
-from engine import build, dump
-from models import E5
-from snapshot import ROOT, DATA, VARIANTS, freeze, verify, location, digest
+from offline.documents import pages
+from shared.engine import build, dump
+from shared.models import E5
+from offline.snapshot import ROOT, DATA, VARIANTS, freeze, verify, location, digest
 
 def main():
     with tempfile.TemporaryDirectory(dir=ROOT) as td:

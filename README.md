@@ -2,6 +2,25 @@
 
 Hệ thống hỏi đáp bằng tiếng Việt trên hai chương trình đào tạo tiếng Anh. Mỗi câu trả lời có thể kèm tên tệp, số trang và mã đoạn để đối chiếu. Dự án chạy trên CPU. Lần đầu cần Internet để tải trọng số EasyOCR, multilingual-e5-small, mmarco-mMiniLMv2-L12-H384-v1 và Qwen2.5-0.5B-Instruct.
 
+## Đọc mã nguồn theo giai đoạn
+
+**Offline** tạo kho tìm kiếm từ PDF. **Online** tra cứu kho khi có câu hỏi. **Evaluation** chạy lại các tình huống và so với đáp án chuẩn.
+
+| Giai đoạn | Mở tệp | Công việc |
+|---|---|---|
+| 1. Nạp dữ liệu | [build_index.py](offline/build_index.py) | Điều phối nạp K25 rồi bổ sung K21, tái sử dụng vectơ K25. |
+| 2. Phân tích trang | [layout_parser.py](offline/layout_parser.py) | PyMuPDF đọc chữ và tọa độ. OpenCV tìm lưới bảng. |
+| 3. Xử lý từng vùng | [region_router.py](offline/region_router.py) | Ghép ô theo hàng, xử lý văn bản và đọc chữ trong ảnh bằng EasyOCR. |
+| 4. Chia đoạn | [documents.py](offline/documents.py) | `pages()` đọc PDF. Sau phân vùng, `chunks()` tạo đoạn tối đa 100 đơn vị cách nhau bằng khoảng trắng, chồng lấn 15 khi cần. |
+| 5. Mã hóa và lập chỉ mục | [models.py](shared/models.py) · [engine.py](shared/engine.py) | `encode()` tạo vectơ E5 cho đoạn và câu hỏi. `build()` lưu chỉ mục, `restore()` đọc lại. |
+| 6. Quản lý phiên bản | [snapshot.py](offline/snapshot.py) | Lưu, kiểm tra và khôi phục G0 (889 đoạn K25) và G1 (1.386 đoạn hai khóa) theo số liệu gốc. |
+| 7. Hiểu câu hỏi | [query.py](online/query.py) | Chuẩn hóa chữ và xác định trường cần tìm như tín chỉ hay mã môn. |
+| 8. Truy xuất và xếp hạng lại | [retrieval.py](online/retrieval.py) · [engine.py](shared/engine.py) | Xử lý câu nối tiếp, lọc nguồn theo khóa bằng SQLite, gộp BM25 và tìm kiếm vectơ bằng RRF rồi xếp hạng lại bằng cross-encoder. |
+| 9. Sinh và dẫn nguồn | [answer.py](online/answer.py) | `prompt()` tạo lời nhắc, Qwen sinh câu trả lời, `verify_answer()` kiểm tra giá trị và gắn tên tệp, trang, mã đoạn. |
+| 10. Đánh giá | [evaluate80.py](evaluation/evaluate80.py) · [grade80.py](evaluation/grade80.py) | Chạy [80 tình huống](evaluation/holdout80.json) rồi chấm câu trả lời và bằng chứng. |
+
+Để theo dõi một câu hỏi từ đầu đến cuối, bắt đầu ở [online/answer.py](online/answer.py), theo `Rag.prepare()` đến `Search.turn()` trong [online/retrieval.py](online/retrieval.py), rồi quay lại `verify_answer()`.
+
 ## Cài đặt
 
 Mở PowerShell trong thư mục dự án. Dùng Python 64 bit và môi trường ảo riêng.
@@ -17,17 +36,17 @@ mkdir input
 - FIE_Công nghệ thông tin 150TC_K25_English.pdf
 - 9. INFORMATION TECHNOLOGY_K21.pdf
 
-Git chỉ chứa mã nguồn, bộ câu hỏi và kết quả tham chiếu. PDF và kho đã dựng được lưu riêng. Nếu đã có bản lưu, giải nén sao cho snapshots/G1/corpus_snapshot.json nằm ngay dưới thư mục dự án theo đúng đường dẫn trên và bỏ qua lệnh build_index.py.
+Git chỉ chứa mã nguồn, bộ câu hỏi và kết quả tham chiếu. PDF và kho đã dựng được lưu riêng. Nếu đã có bản lưu, giải nén sao cho snapshots/G1/corpus_snapshot.json nằm ngay dưới thư mục dự án theo đúng đường dẫn trên và bỏ qua lệnh `python -m offline.build_index`.
 
 ## Nạp tài liệu và hỏi đáp
 
 ~~~powershell
-.\.venv\Scripts\python.exe build_index.py
-.\.venv\Scripts\python.exe snapshot.py verify G1
+.\.venv\Scripts\python.exe -m offline.build_index
+.\.venv\Scripts\python.exe -m offline.snapshot verify G1
 .\Chay-RAG.cmd
 ~~~
 
-Trên Linux hoặc macOS, kích hoạt môi trường ảo rồi chạy python build_index.py và python rag_answer.py. Luôn chạy từ thư mục gốc.
+Trên Linux hoặc macOS, kích hoạt môi trường ảo rồi chạy python -m offline.build_index và python -m online.answer. Luôn chạy từ thư mục gốc.
 
 Thử nhập lần lượt
 
@@ -42,24 +61,17 @@ Còn K25 thì sao?
 
 /trace bật hoặc tắt phần bằng chứng và bản sinh. /new xóa ngữ cảnh hội thoại. /exit kết thúc phiên.
 
-## Luồng xử lý
-
-1. documents.py, layout_parser.py và region_router.py đọc PDF bằng PyMuPDF, phát hiện lưới bảng bằng OpenCV và định tuyến theo loại vùng. Cấu hình dựng kho chỉ chạy EasyOCR cho ảnh nhúng. Mỗi đoạn tối đa 100 đơn vị tách theo khoảng trắng, chồng lấn 15 đơn vị khi cần.
-2. build_index.py tạo G0 từ K25 rồi ghép vectơ K21 vào G1, giữ nguyên G0. Mốc tham chiếu theo vùng là 889 và 1.386 đoạn. Phiên bản thư viện hoặc tài liệu khác có thể làm thay đổi kết quả. Bản lưu mới chứa dữ liệu và chỉ mục. Mã nguồn do Git quản lý.
-3. models.py và engine.py tạo vectơ E5, kết hợp BM25 với tìm kiếm vectơ bằng RRF. online.py và g1.py xử lý câu hỏi, lọc theo khóa bằng SQLite và xếp hạng lại bằng cross-encoder.
-4. rag_answer.py gửi bằng chứng cho Qwen, đối chiếu kết quả với hàng học phần và dẫn nguồn. Khi thiếu dữ liệu, hệ thống có thể hỏi lại hoặc từ chối.
-
-Dùng python snapshot.py restore G0 --to restored-G0 trong môi trường đã kích hoạt để khôi phục ra thư mục mới. Khi thay PDF, giữ bản lưu cũ và dựng lại trong bản sao sạch để tránh ghi đè.
+Dùng python -m offline.snapshot restore G0 --to restored-G0 trong môi trường đã kích hoạt để khôi phục ra thư mục mới. Khi thay PDF, giữ bản lưu cũ và dựng lại trong bản sao sạch để tránh ghi đè.
 
 ## Đánh giá
 
 Chạy Do-80.cmd trên Windows hoặc dùng hai lệnh dưới trong môi trường ảo. Tên thư mục đầu ra phải mới.
 
 ~~~text
-python evaluate80.py run80-new
-python grade80.py run80-new
+python -m evaluation.evaluate80 run80-new
+python -m evaluation.grade80 run80-new
 ~~~
 
-holdout80.json chứa câu hỏi và đáp án chuẩn. Mỗi lần chạy sinh 80 nhật ký riêng, results.csv và summary.json. Hai tệp trong evaluation/ là kết quả đã lưu từ thí nghiệm gốc. Trong 72 câu có đáp án, Qwen khớp 0 câu khi thiếu tài liệu và 52 câu khi có tài liệu. Sau kiểm tra, 69 câu đúng giá trị và 68 câu đúng cả bằng chứng. Tám tình huống còn lại kiểm tra hỏi lại và từ chối.
+evaluation/holdout80.json chứa câu hỏi và đáp án chuẩn. Mỗi lần chạy sinh 80 nhật ký riêng, results.csv và summary.json. Hai tệp trong evaluation/ là kết quả đã lưu từ thí nghiệm gốc. Trong 72 câu có đáp án, Qwen khớp 0 câu khi thiếu tài liệu và 52 câu khi có tài liệu. Sau kiểm tra, 69 câu đúng giá trị và 68 câu đúng cả bằng chứng. Tám tình huống còn lại kiểm tra hỏi lại và từ chối.
 
 Bản này tập trung vào hỏi đáp hai khóa và bộ 80 tình huống. Các thử nghiệm độc lập về FAISS, Qdrant, các mô hình embedding khác và các bản demo cũ nằm ngoài phạm vi gói này.
