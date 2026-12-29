@@ -1,0 +1,118 @@
+﻿id,kind,history,question,expected,alone,rag,final,mode,alone_ok,rag_ok,final_ok,raw_grounded,final_grounded,control
+H01,credit,,K21 học Internship được mấy tín chỉ?,4,UNKNOWN,4,4,model,0,1,1,1,1,
+H02,code,,Cho mình xin mã môn Internship K21,ITIN441085E,K21,ITIN441085E,ITIN441085E,model,0,1,1,1,1,
+H03,credit,,Internship may tin chi khoa 25?,2,UNKNOWN,2,2,model,0,1,1,1,1,
+H04,code,,K25 ghi mã học phần nào cho Internship?,ITIN421085E,UNKNOWN,ITIN421085E,ITIN421085E,model,0,1,1,1,1,
+H05,credit,,Số tín chỉ của Windows Programming trong K21?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H06,code,,Cho mình xin mã môn Windows Programming K21,WIPR230579E,UNKNOWN,WIPR230579E,WIPR230579E,model,0,1,1,1,1,
+H07,credit,,K25 học Windows Programming được mấy tín chỉ?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H08,code,,K25 ghi mã học phần nào cho Windows Programming?,WIPR230579E,UNKNOWN,WIPR230579E,WIPR230579E,model,0,1,1,1,1,
+H09,credit,,Information Security may tin chi khoa 21?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H10,code,,Cho mình xin mã môn Information Security K21,INSE330380E,K21,INSE330380E,INSE330380E,model,0,1,1,1,1,
+H11,credit,,Số tín chỉ của Information Security trong K25?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H12,code,,K25 ghi mã học phần nào cho Information Security?,INSE330380E,UNKNOWN,INSE330380E,INSE330380E,model,0,1,1,1,1,
+H13,credit,,K21 học Networking Essentials được mấy tín chỉ?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H14,code,,Cho mình xin mã môn Networking Essentials K21,NEES330380E,K21,NEES330380E,NEES330380E,model,0,1,1,1,1,
+H15,credit,,Networking Essentials may tin chi khoa 25?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H16,code,,K25 ghi mã học phần nào cho Networking Essentials?,NEES330380E,UNKNOWN,NEES330380E,NEES330380E,model,0,1,1,1,1,
+H17,credit,,Số tín chỉ của Data Mining trong K21?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H18,code,,Cho mình xin mã môn Data Mining K21,DAMI330484E,DATA-MINING-K21,DAMI330484E,DAMI330484E,model,0,1,1,1,1,
+H19,credit,,K25 học Data Mining được mấy tín chỉ?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H20,code,,K25 ghi mã học phần nào cho Data Mining?,DAMI330484E,UNKNOWN,DAMI330484E,DAMI330484E,model,0,1,1,1,1,
+H21,credit,,Software Testing may tin chi khoa 21?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H22,code,,Cho mình xin mã môn Software Testing K21,SOTE431079E,UNKNOWN,SOTE431079E,SOTE431079E,model,0,1,1,1,1,
+H23,credit,,Số tín chỉ của Software Testing trong K25?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H24,code,,K25 ghi mã học phần nào cho Software Testing?,SOTE431079E,UNKNOWN,SOTE431079E,SOTE431079E,model,0,1,1,1,1,
+H25,credit,,K21 học Big Data Essentials được mấy tín chỉ?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H26,code,,Cho mình xin mã môn Big Data Essentials K21,BDES333877E,K21,BDAN333977E,BDES333877E,field,0,0,1,0,1,
+H27,credit,,Big Data Essentials may tin chi khoa 25?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H28,code,,K25 ghi mã học phần nào cho Big Data Essentials?,BDES333877E,UNKNOWN,BDES233877,refuse,refuse,0,0,0,0,0,
+H29,credit,,Số tín chỉ của Advanced Networking Technology trong K21?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H30,code,,Cho mình xin mã môn Advanced Networking Technology K21,ADNT330580E,UNKNOWN,ADNT330580E,ADNT330580E,model,0,1,1,1,1,
+H31,credit,,K25 học Advanced Networking Technology được mấy tín chỉ?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H32,code,,K25 ghi mã học phần nào cho Advanced Networking Technology?,ADNT330580E,UNKNOWN,ADNT330580E,ADNT330580E,model,0,1,1,1,1,
+H33,credit,,IT Project may tin chi khoa 21?,1,UNKNOWN,1,1,model,0,1,1,1,1,
+H34,code,,Cho mình xin mã môn IT Project K21,PROJ215879E,UNKNOWN,PROJ215879E,PROJ215879E,model,0,1,1,1,1,
+H35,credit,,Số tín chỉ của Mobile Programming trong K21?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H36,code,,K21 ghi mã học phần nào cho Mobile Programming?,MOPR331279E,UNKNOWN,MOPR331279E,MOPR331279E,model,0,1,1,1,1,
+H37,credit,,K21 học Ethical Hacking được mấy tín chỉ?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H38,code,,Cho mình xin mã môn Ethical Hacking K21,ETHA332080E,UNKNOWN,ETHA332080E,ETHA332080E,model,0,1,1,1,1,
+H39,credit,,Database System may tin chi khoa 21?,3,UNKNOWN,3,refuse,refuse,0,1,0,0,0,
+H40,code,,K21 ghi mã học phần nào cho Database System?,DBSY230184E,UNKNOWN,DBMS330284E,refuse,refuse,0,0,0,0,0,
+H41,credit,,Số tín chỉ của Database Systems trong K25?,4,UNKNOWN,4,4,model,0,1,1,1,1,
+H42,code,,Cho mình xin mã môn Database Systems K25,DBSY240184E,K25,DBSY240184E,DBSY240184E,model,0,1,1,1,1,
+H43,credit,,K25 học Cloud Computing được mấy tín chỉ?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H44,code,,K25 ghi mã học phần nào cho Cloud Computing?,CLCO332779E,UNKNOWN,CLCO332721,CLCO332779E,field,0,0,1,0,1,
+H45,credit,,General Economics may tin chi khoa 25?,2,UNKNOWN,2,2,model,0,1,1,1,1,
+H46,code,,Cho mình xin mã môn General Economics K25,GEEC220105E,UNKNOWN,GEEC220105E,GEEC220105E,model,0,1,1,1,1,
+H47,credit,,Số tín chỉ của Learning Skills trong K25?,2,UNKNOWN,2,2,model,0,1,1,1,1,
+H48,code,,K25 ghi mã học phần nào cho Learning Skills?,LESK120190E,UNKNOWN,LESK120190E,LESK120190E,model,0,1,1,1,1,
+H49,compare,,So sánh số tín chỉ Internship K21 và K25,"4,2","K21: 30%
+K25: 40%
+
+So sánh số tín chỉ Internship","To compare the number of credits for Internship courses between K21 and K25:
+
+For K21:","4,2",field,0,0,1,0,1,
+H50,sum,,Tổng tín chỉ Internship và Database Systems K25?,6,UNKNOWN,"The total credit for the course ""Internship"" is 2 credits, and the total credit for the course ""Database",6,field,0,0,1,0,1,
+H51,follow,Internship K25 bao nhiêu tín chỉ?,Còn K21 thì sao?,4,UNKNOWN,4,4,model,0,1,1,1,1,
+H52,clarify,,Internship bao nhiêu tín chỉ?,clarify,,,clarify,clarify,,,,,,1
+H53,compare,,So sánh số tín chỉ Windows Programming K21 và K25,"3,3","K21: 90%
+K25: 85%
+
+So sánh số tín chỉ Windows Programming","To compare the number of credits for Windows Programming between K21 and K25, I'll need to look at","3,3",field,0,0,1,0,1,
+H54,sum,,Tổng tín chỉ Windows Programming và Cloud Computing K25?,6,UNKNOWN,UNKNOWN,6,field,0,0,1,0,1,
+H55,follow,Windows Programming K25 bao nhiêu tín chỉ?,Còn K21 thì sao?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H56,refuse,,Windows Programming K23 bao nhiêu tín chỉ?,refuse,,,refuse,refuse,,,,,,1
+H57,compare,,So sánh số tín chỉ Information Security K21 và K25,"3,3","K21: 90%
+K25: 85%
+
+So sánh số tín chỉ của K","To compare the number of credits for ""Information Security"" between K21 and K25, I'll need to","3,3",field,0,0,1,0,1,
+H58,sum,,Tổng tín chỉ Information Security và General Economics K25?,5,UNKNOWN,"To calculate the total credit for Information Security and General Economics, we need to sum up the credits from both courses.
+
+For",5,field,0,0,1,0,1,
+H59,follow,Information Security K25 bao nhiêu tín chỉ?,Còn K21 thì sao?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H60,clarify,,Information Security bao nhiêu tín chỉ?,clarify,,,clarify,clarify,,,,,,1
+H61,compare,,So sánh số tín chỉ Networking Essentials K21 và K25,"3,3","K21: 30 credits
+K25: 40 credits
+
+So sánh số tín chỉ","K21: 3 credits
+K25: 3 (2+1)
+
+So sánh kết quả","3,3",field,0,0,1,0,1,
+H62,sum,,Tổng tín chỉ Networking Essentials và Learning Skills K25?,5,UNKNOWN,"To calculate the total credit for both ""Networking Essentials"" and ""Learning Skills"", we need to sum up their respective credits",5,field,0,0,1,0,1,
+H63,follow,Networking Essentials K25 bao nhiêu tín chỉ?,Còn K21 thì sao?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H64,refuse,,Networking Essentials K23 bao nhiêu tín chỉ?,refuse,,,refuse,refuse,,,,,,1
+H65,compare,,So sánh số tín chỉ Data Mining K21 và K25,"3,3","K21: 90%
+K25: 85%
+
+So sánh số tín chỉ Data Mining","To compare the number of credits for Data Mining (K21) and Data Mining (K25), I'll","3,3",field,0,0,1,0,1,
+H66,sum,,Tổng tín chỉ Data Mining và Database Systems K25?,7,UNKNOWN,UNKNOWN,7,field,0,0,1,0,1,
+H67,follow,Data Mining K25 bao nhiêu tín chỉ?,Còn K21 thì sao?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H68,clarify,,Data Mining bao nhiêu tín chỉ?,clarify,,,clarify,clarify,,,,,,1
+H69,compare,,So sánh số tín chỉ Software Testing K21 và K25,"3,3","K21: 90%
+K25: 85%
+
+So sánh số tín chỉ Software Testing","To compare the number of credits for Software Testing between K21 and K25, I'll need to look at","3,3",field,0,0,1,0,1,
+H70,sum,,Tổng tín chỉ Software Testing và Cloud Computing K25?,6,UNKNOWN,30,6,field,0,0,1,0,1,
+H71,follow,Software Testing K25 bao nhiêu tín chỉ?,Còn K21 thì sao?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H72,refuse,,Software Testing K23 bao nhiêu tín chỉ?,refuse,,,refuse,refuse,,,,,,1
+H73,compare,,So sánh số tín chỉ Big Data Essentials K21 và K25,"3,3","K21: 30 credits
+K25: 40 credits
+
+So sánh số tín chỉ","To compare the number of credits for Big Data Essentials (K21) and Big Data Essentials (K25),","3,3",field,0,0,1,0,1,
+H74,sum,,Tổng tín chỉ Big Data Essentials và General Economics K25?,5,UNKNOWN,"The total credit for Big Data Essentials is 3 and for General Economics is 2.
+
+Therefore, the answer is:",5,field,0,0,1,0,0,
+H75,follow,Big Data Essentials K25 bao nhiêu tín chỉ?,Còn K21 thì sao?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H76,clarify,,Big Data Essentials bao nhiêu tín chỉ?,clarify,,,clarify,clarify,,,,,,1
+H77,compare,,So sánh số tín chỉ Advanced Networking Technology K21 và K25,"3,3","K21: 90%
+K25: 85%
+
+So sánh số tín chỉ:
+-","K21: 3 credits
+K25: 3 credits
+
+The courses have the same number of credits","3,3",field,0,0,1,0,1,
+H78,sum,,Tổng tín chỉ Advanced Networking Technology và Learning Skills K25?,5,UNKNOWN,The total credit for Advanced Networking Technology and Learning Skills is 3 (credits).,5,field,0,0,1,0,1,
+H79,follow,Advanced Networking Technology K25 bao nhiêu tín chỉ?,Còn K21 thì sao?,3,UNKNOWN,3,3,model,0,1,1,1,1,
+H80,refuse,,Advanced Networking Technology K23 bao nhiêu tín chỉ?,refuse,,,refuse,refuse,,,,,,1

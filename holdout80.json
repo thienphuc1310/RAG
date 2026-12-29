@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "H01",
+    "q": "K21 học Internship được mấy tín chỉ?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Internship",
+        "year": "K21",
+        "code": "ITIN441085E",
+        "credit": "4",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "H02",
+    "q": "Cho mình xin mã môn Internship K21",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Internship",
+        "year": "K21",
+        "code": "ITIN441085E",
+        "credit": "4",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "H03",
+    "q": "Internship may tin chi khoa 25?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Internship",
+        "year": "K25",
+        "code": "ITIN421085E",
+        "credit": "2",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "H04",
+    "q": "K25 ghi mã học phần nào cho Internship?",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Internship",
+        "year": "K25",
+        "code": "ITIN421085E",
+        "credit": "2",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "H05",
+    "q": "Số tín chỉ của Windows Programming trong K21?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Windows Programming",
+        "year": "K21",
+        "code": "WIPR230579E",
+        "credit": "3",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "H06",
+    "q": "Cho mình xin mã môn Windows Programming K21",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Windows Programming",
+        "year": "K21",
+        "code": "WIPR230579E",
+        "credit": "3",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "H07",
+    "q": "K25 học Windows Programming được mấy tín chỉ?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Windows Programming",
+        "year": "K25",
+        "code": "WIPR230579E",
+        "credit": "3",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "H08",
+    "q": "K25 ghi mã học phần nào cho Windows Programming?",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Windows Programming",
+        "year": "K25",
+        "code": "WIPR230579E",
+        "credit": "3",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "H09",
+    "q": "Information Security may tin chi khoa 21?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Information Security",
+        "year": "K21",
+        "code": "INSE330380E",
+        "credit": "3",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "H10",
+    "q": "Cho mình xin mã môn Information Security K21",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Information Security",
+        "year": "K21",
+        "code": "INSE330380E",
+        "credit": "3",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "H11",
+    "q": "Số tín chỉ của Information Security trong K25?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Information Security",
+        "year": "K25",
+        "code": "INSE330380E",
+        "credit": "3",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "H12",
+    "q": "K25 ghi mã học phần nào cho Information Security?",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Information Security",
+        "year": "K25",
+        "code": "INSE330380E",
+        "credit": "3",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "H13",
+    "q": "K21 học Networking Essentials được mấy tín chỉ?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Networking Essentials",
+        "year": "K21",
+        "code": "NEES330380E",
+        "credit": "3",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "H14",
+    "q": "Cho mình xin mã môn Networking Essentials K21",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Networking Essentials",
+        "year": "K21",
+        "code": "NEES330380E",
+        "credit": "3",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "H15",
+    "q": "Networking Essentials may tin chi khoa 25?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Networking Essentials",
+        "year": "K25",
+        "code": "NEES330380E",
+        "credit": "3",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "H16",
+    "q": "K25 ghi mã học phần nào cho Networking Essentials?",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Networking Essentials",
+        "year": "K25",
+        "code": "NEES330380E",
+        "credit": "3",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "H17",
+    "q": "Số tín chỉ của Data Mining trong K21?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Data Mining",
+        "year": "K21",
+        "code": "DAMI330484E",
+        "credit": "3",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "H18",
+    "q": "Cho mình xin mã môn Data Mining K21",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Data Mining",
+        "year": "K21",
+        "code": "DAMI330484E",
+        "credit": "3",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "H19",
+    "q": "K25 học Data Mining được mấy tín chỉ?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Data Mining",
+        "year": "K25",
+        "code": "DAMI330484E",
+        "credit": "3",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "H20",
+    "q": "K25 ghi mã học phần nào cho Data Mining?",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Data Mining",
+        "year": "K25",
+        "code": "DAMI330484E",
+        "credit": "3",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "H21",
+    "q": "Software Testing may tin chi khoa 21?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Software Testing",
+        "year": "K21",
+        "code": "SOTE431079E",
+        "credit": "3",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "H22",
+    "q": "Cho mình xin mã môn Software Testing K21",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Software Testing",
+        "year": "K21",
+        "code": "SOTE431079E",
+        "credit": "3",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "H23",
+    "q": "Số tín chỉ của Software Testing trong K25?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Software Testing",
+        "year": "K25",
+        "code": "SOTE431079E",
+        "credit": "3",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "H24",
+    "q": "K25 ghi mã học phần nào cho Software Testing?",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Software Testing",
+        "year": "K25",
+        "code": "SOTE431079E",
+        "credit": "3",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "H25",
+    "q": "K21 học Big Data Essentials được mấy tín chỉ?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Big Data Essentials",
+        "year": "K21",
+        "code": "BDES333877E",
+        "credit": "3",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "H26",
+    "q": "Cho mình xin mã môn Big Data Essentials K21",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Big Data Essentials",
+        "year": "K21",
+        "code": "BDES333877E",
+        "credit": "3",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "H27",
+    "q": "Big Data Essentials may tin chi khoa 25?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Big Data Essentials",
+        "year": "K25",
+        "code": "BDES333877E",
+        "credit": "3",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "H28",
+    "q": "K25 ghi mã học phần nào cho Big Data Essentials?",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Big Data Essentials",
+        "year": "K25",
+        "code": "BDES333877E",
+        "credit": "3",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "H29",
+    "q": "Số tín chỉ của Advanced Networking Technology trong K21?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Advanced Networking Technology",
+        "year": "K21",
+        "code": "ADNT330580E",
+        "credit": "3",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "H30",
+    "q": "Cho mình xin mã môn Advanced Networking Technology K21",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Advanced Networking Technology",
+        "year": "K21",
+        "code": "ADNT330580E",
+        "credit": "3",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "H31",
+    "q": "K25 học Advanced Networking Technology được mấy tín chỉ?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Advanced Networking Technology",
+        "year": "K25",
+        "code": "ADNT330580E",
+        "credit": "3",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "H32",
+    "q": "K25 ghi mã học phần nào cho Advanced Networking Technology?",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Advanced Networking Technology",
+        "year": "K25",
+        "code": "ADNT330580E",
+        "credit": "3",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "H33",
+    "q": "IT Project may tin chi khoa 21?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "IT Project",
+        "year": "K21",
+        "code": "PROJ215879E",
+        "credit": "1",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "H34",
+    "q": "Cho mình xin mã môn IT Project K21",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "IT Project",
+        "year": "K21",
+        "code": "PROJ215879E",
+        "credit": "1",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "H35",
+    "q": "Số tín chỉ của Mobile Programming trong K21?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Mobile Programming",
+        "year": "K21",
+        "code": "MOPR331279E",
+        "credit": "3",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "H36",
+    "q": "K21 ghi mã học phần nào cho Mobile Programming?",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Mobile Programming",
+        "year": "K21",
+        "code": "MOPR331279E",
+        "credit": "3",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "H37",
+    "q": "K21 học Ethical Hacking được mấy tín chỉ?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Ethical Hacking",
+        "year": "K21",
+        "code": "ETHA332080E",
+        "credit": "3",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "H38",
+    "q": "Cho mình xin mã môn Ethical Hacking K21",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Ethical Hacking",
+        "year": "K21",
+        "code": "ETHA332080E",
+        "credit": "3",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "H39",
+    "q": "Database System may tin chi khoa 21?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Database System",
+        "year": "K21",
+        "code": "DBSY230184E",
+        "credit": "3",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "H40",
+    "q": "K21 ghi mã học phần nào cho Database System?",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Database System",
+        "year": "K21",
+        "code": "DBSY230184E",
+        "credit": "3",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "H41",
+    "q": "Số tín chỉ của Database Systems trong K25?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Database Systems",
+        "year": "K25",
+        "code": "DBSY240184E",
+        "credit": "4",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "H42",
+    "q": "Cho mình xin mã môn Database Systems K25",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Database Systems",
+        "year": "K25",
+        "code": "DBSY240184E",
+        "credit": "4",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "H43",
+    "q": "K25 học Cloud Computing được mấy tín chỉ?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Cloud Computing",
+        "year": "K25",
+        "code": "CLCO332779E",
+        "credit": "3",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "H44",
+    "q": "K25 ghi mã học phần nào cho Cloud Computing?",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Cloud Computing",
+        "year": "K25",
+        "code": "CLCO332779E",
+        "credit": "3",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "H45",
+    "q": "General Economics may tin chi khoa 25?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "General Economics",
+        "year": "K25",
+        "code": "GEEC220105E",
+        "credit": "2",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "H46",
+    "q": "Cho mình xin mã môn General Economics K25",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "General Economics",
+        "year": "K25",
+        "code": "GEEC220105E",
+        "credit": "2",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "H47",
+    "q": "Số tín chỉ của Learning Skills trong K25?",
+    "history": "",
+    "kind": "credit",
+    "gold": [
+      {
+        "name": "Learning Skills",
+        "year": "K25",
+        "code": "LESK120190E",
+        "credit": "2",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "H48",
+    "q": "K25 ghi mã học phần nào cho Learning Skills?",
+    "history": "",
+    "kind": "code",
+    "gold": [
+      {
+        "name": "Learning Skills",
+        "year": "K25",
+        "code": "LESK120190E",
+        "credit": "2",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "H49",
+    "q": "So sánh số tín chỉ Internship K21 và K25",
+    "history": "",
+    "kind": "compare",
+    "gold": [
+      {
+        "name": "Internship",
+        "year": "K21",
+        "code": "ITIN441085E",
+        "credit": "4",
+        "page": 4
+      },
+      {
+        "name": "Internship",
+        "year": "K25",
+        "code": "ITIN421085E",
+        "credit": "2",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "H50",
+    "q": "Tổng tín chỉ Internship và Database Systems K25?",
+    "history": "",
+    "kind": "sum",
+    "gold": [
+      {
+        "name": "Internship",
+        "year": "K25",
+        "code": "ITIN421085E",
+        "credit": "2",
+        "page": 7
+      },
+      {
+        "name": "Database Systems",
+        "year": "K25",
+        "code": "DBSY240184E",
+        "credit": "4",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "H51",
+    "q": "Còn K21 thì sao?",
+    "history": "Internship K25 bao nhiêu tín chỉ?",
+    "kind": "follow",
+    "gold": [
+      {
+        "name": "Internship",
+        "year": "K21",
+        "code": "ITIN441085E",
+        "credit": "4",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "H52",
+    "q": "Internship bao nhiêu tín chỉ?",
+    "history": "",
+    "kind": "clarify",
+    "gold": []
+  },
+  {
+    "id": "H53",
+    "q": "So sánh số tín chỉ Windows Programming K21 và K25",
+    "history": "",
+    "kind": "compare",
+    "gold": [
+      {
+        "name": "Windows Programming",
+        "year": "K21",
+        "code": "WIPR230579E",
+        "credit": "3",
+        "page": 3
+      },
+      {
+        "name": "Windows Programming",
+        "year": "K25",
+        "code": "WIPR230579E",
+        "credit": "3",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "H54",
+    "q": "Tổng tín chỉ Windows Programming và Cloud Computing K25?",
+    "history": "",
+    "kind": "sum",
+    "gold": [
+      {
+        "name": "Windows Programming",
+        "year": "K25",
+        "code": "WIPR230579E",
+        "credit": "3",
+        "page": 6
+      },
+      {
+        "name": "Cloud Computing",
+        "year": "K25",
+        "code": "CLCO332779E",
+        "credit": "3",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "H55",
+    "q": "Còn K21 thì sao?",
+    "history": "Windows Programming K25 bao nhiêu tín chỉ?",
+    "kind": "follow",
+    "gold": [
+      {
+        "name": "Windows Programming",
+        "year": "K21",
+        "code": "WIPR230579E",
+        "credit": "3",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "H56",
+    "q": "Windows Programming K23 bao nhiêu tín chỉ?",
+    "history": "",
+    "kind": "refuse",
+    "gold": []
+  },
+  {
+    "id": "H57",
+    "q": "So sánh số tín chỉ Information Security K21 và K25",
+    "history": "",
+    "kind": "compare",
+    "gold": [
+      {
+        "name": "Information Security",
+        "year": "K21",
+        "code": "INSE330380E",
+        "credit": "3",
+        "page": 3
+      },
+      {
+        "name": "Information Security",
+        "year": "K25",
+        "code": "INSE330380E",
+        "credit": "3",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "H58",
+    "q": "Tổng tín chỉ Information Security và General Economics K25?",
+    "history": "",
+    "kind": "sum",
+    "gold": [
+      {
+        "name": "Information Security",
+        "year": "K25",
+        "code": "INSE330380E",
+        "credit": "3",
+        "page": 6
+      },
+      {
+        "name": "General Economics",
+        "year": "K25",
+        "code": "GEEC220105E",
+        "credit": "2",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "H59",
+    "q": "Còn K21 thì sao?",
+    "history": "Information Security K25 bao nhiêu tín chỉ?",
+    "kind": "follow",
+    "gold": [
+      {
+        "name": "Information Security",
+        "year": "K21",
+        "code": "INSE330380E",
+        "credit": "3",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "H60",
+    "q": "Information Security bao nhiêu tín chỉ?",
+    "history": "",
+    "kind": "clarify",
+    "gold": []
+  },
+  {
+    "id": "H61",
+    "q": "So sánh số tín chỉ Networking Essentials K21 và K25",
+    "history": "",
+    "kind": "compare",
+    "gold": [
+      {
+        "name": "Networking Essentials",
+        "year": "K21",
+        "code": "NEES330380E",
+        "credit": "3",
+        "page": 3
+      },
+      {
+        "name": "Networking Essentials",
+        "year": "K25",
+        "code": "NEES330380E",
+        "credit": "3",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "H62",
+    "q": "Tổng tín chỉ Networking Essentials và Learning Skills K25?",
+    "history": "",
+    "kind": "sum",
+    "gold": [
+      {
+        "name": "Networking Essentials",
+        "year": "K25",
+        "code": "NEES330380E",
+        "credit": "3",
+        "page": 6
+      },
+      {
+        "name": "Learning Skills",
+        "year": "K25",
+        "code": "LESK120190E",
+        "credit": "2",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "H63",
+    "q": "Còn K21 thì sao?",
+    "history": "Networking Essentials K25 bao nhiêu tín chỉ?",
+    "kind": "follow",
+    "gold": [
+      {
+        "name": "Networking Essentials",
+        "year": "K21",
+        "code": "NEES330380E",
+        "credit": "3",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "H64",
+    "q": "Networking Essentials K23 bao nhiêu tín chỉ?",
+    "history": "",
+    "kind": "refuse",
+    "gold": []
+  },
+  {
+    "id": "H65",
+    "q": "So sánh số tín chỉ Data Mining K21 và K25",
+    "history": "",
+    "kind": "compare",
+    "gold": [
+      {
+        "name": "Data Mining",
+        "year": "K21",
+        "code": "DAMI330484E",
+        "credit": "3",
+        "page": 4
+      },
+      {
+        "name": "Data Mining",
+        "year": "K25",
+        "code": "DAMI330484E",
+        "credit": "3",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "H66",
+    "q": "Tổng tín chỉ Data Mining và Database Systems K25?",
+    "history": "",
+    "kind": "sum",
+    "gold": [
+      {
+        "name": "Data Mining",
+        "year": "K25",
+        "code": "DAMI330484E",
+        "credit": "3",
+        "page": 7
+      },
+      {
+        "name": "Database Systems",
+        "year": "K25",
+        "code": "DBSY240184E",
+        "credit": "4",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "H67",
+    "q": "Còn K21 thì sao?",
+    "history": "Data Mining K25 bao nhiêu tín chỉ?",
+    "kind": "follow",
+    "gold": [
+      {
+        "name": "Data Mining",
+        "year": "K21",
+        "code": "DAMI330484E",
+        "credit": "3",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "H68",
+    "q": "Data Mining bao nhiêu tín chỉ?",
+    "history": "",
+    "kind": "clarify",
+    "gold": []
+  },
+  {
+    "id": "H69",
+    "q": "So sánh số tín chỉ Software Testing K21 và K25",
+    "history": "",
+    "kind": "compare",
+    "gold": [
+      {
+        "name": "Software Testing",
+        "year": "K21",
+        "code": "SOTE431079E",
+        "credit": "3",
+        "page": 4
+      },
+      {
+        "name": "Software Testing",
+        "year": "K25",
+        "code": "SOTE431079E",
+        "credit": "3",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "H70",
+    "q": "Tổng tín chỉ Software Testing và Cloud Computing K25?",
+    "history": "",
+    "kind": "sum",
+    "gold": [
+      {
+        "name": "Software Testing",
+        "year": "K25",
+        "code": "SOTE431079E",
+        "credit": "3",
+        "page": 7
+      },
+      {
+        "name": "Cloud Computing",
+        "year": "K25",
+        "code": "CLCO332779E",
+        "credit": "3",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "H71",
+    "q": "Còn K21 thì sao?",
+    "history": "Software Testing K25 bao nhiêu tín chỉ?",
+    "kind": "follow",
+    "gold": [
+      {
+        "name": "Software Testing",
+        "year": "K21",
+        "code": "SOTE431079E",
+        "credit": "3",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "H72",
+    "q": "Software Testing K23 bao nhiêu tín chỉ?",
+    "history": "",
+    "kind": "refuse",
+    "gold": []
+  },
+  {
+    "id": "H73",
+    "q": "So sánh số tín chỉ Big Data Essentials K21 và K25",
+    "history": "",
+    "kind": "compare",
+    "gold": [
+      {
+        "name": "Big Data Essentials",
+        "year": "K21",
+        "code": "BDES333877E",
+        "credit": "3",
+        "page": 4
+      },
+      {
+        "name": "Big Data Essentials",
+        "year": "K25",
+        "code": "BDES333877E",
+        "credit": "3",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "H74",
+    "q": "Tổng tín chỉ Big Data Essentials và General Economics K25?",
+    "history": "",
+    "kind": "sum",
+    "gold": [
+      {
+        "name": "Big Data Essentials",
+        "year": "K25",
+        "code": "BDES333877E",
+        "credit": "3",
+        "page": 7
+      },
+      {
+        "name": "General Economics",
+        "year": "K25",
+        "code": "GEEC220105E",
+        "credit": "2",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "H75",
+    "q": "Còn K21 thì sao?",
+    "history": "Big Data Essentials K25 bao nhiêu tín chỉ?",
+    "kind": "follow",
+    "gold": [
+      {
+        "name": "Big Data Essentials",
+        "year": "K21",
+        "code": "BDES333877E",
+        "credit": "3",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "H76",
+    "q": "Big Data Essentials bao nhiêu tín chỉ?",
+    "history": "",
+    "kind": "clarify",
+    "gold": []
+  },
+  {
+    "id": "H77",
+    "q": "So sánh số tín chỉ Advanced Networking Technology K21 và K25",
+    "history": "",
+    "kind": "compare",
+    "gold": [
+      {
+        "name": "Advanced Networking Technology",
+        "year": "K21",
+        "code": "ADNT330580E",
+        "credit": "3",
+        "page": 4
+      },
+      {
+        "name": "Advanced Networking Technology",
+        "year": "K25",
+        "code": "ADNT330580E",
+        "credit": "3",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "H78",
+    "q": "Tổng tín chỉ Advanced Networking Technology và Learning Skills K25?",
+    "history": "",
+    "kind": "sum",
+    "gold": [
+      {
+        "name": "Advanced Networking Technology",
+        "year": "K25",
+        "code": "ADNT330580E",
+        "credit": "3",
+        "page": 7
+      },
+      {
+        "name": "Learning Skills",
+        "year": "K25",
+        "code": "LESK120190E",
+        "credit": "2",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "H79",
+    "q": "Còn K21 thì sao?",
+    "history": "Advanced Networking Technology K25 bao nhiêu tín chỉ?",
+    "kind": "follow",
+    "gold": [
+      {
+        "name": "Advanced Networking Technology",
+        "year": "K21",
+        "code": "ADNT330580E",
+        "credit": "3",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "H80",
+    "q": "Advanced Networking Technology K23 bao nhiêu tín chỉ?",
+    "history": "",
+    "kind": "refuse",
+    "gold": []
+  }
+]

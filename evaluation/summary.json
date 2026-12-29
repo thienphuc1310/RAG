@@ -1,0 +1,103 @@
+{
+  "clarify": {
+    "n": 4,
+    "alone_ok": 0,
+    "rag_ok": 0,
+    "final_ok": 0,
+    "raw_grounded": 0,
+    "final_grounded": 0,
+    "control": 4,
+    "modes": {
+      "clarify": 4
+    }
+  },
+  "code": {
+    "n": 24,
+    "alone_ok": 0,
+    "rag_ok": 20,
+    "final_ok": 22,
+    "raw_grounded": 20,
+    "final_grounded": 22,
+    "control": 0,
+    "modes": {
+      "model": 20,
+      "field": 2,
+      "refuse": 2
+    }
+  },
+  "compare": {
+    "n": 8,
+    "alone_ok": 0,
+    "rag_ok": 0,
+    "final_ok": 8,
+    "raw_grounded": 0,
+    "final_grounded": 8,
+    "control": 0,
+    "modes": {
+      "field": 8
+    }
+  },
+  "credit": {
+    "n": 24,
+    "alone_ok": 0,
+    "rag_ok": 24,
+    "final_ok": 23,
+    "raw_grounded": 23,
+    "final_grounded": 23,
+    "control": 0,
+    "modes": {
+      "model": 23,
+      "refuse": 1
+    }
+  },
+  "follow": {
+    "n": 8,
+    "alone_ok": 0,
+    "rag_ok": 8,
+    "final_ok": 8,
+    "raw_grounded": 8,
+    "final_grounded": 8,
+    "control": 0,
+    "modes": {
+      "model": 8
+    }
+  },
+  "refuse": {
+    "n": 4,
+    "alone_ok": 0,
+    "rag_ok": 0,
+    "final_ok": 0,
+    "raw_grounded": 0,
+    "final_grounded": 0,
+    "control": 4,
+    "modes": {
+      "refuse": 4
+    }
+  },
+  "sum": {
+    "n": 8,
+    "alone_ok": 0,
+    "rag_ok": 0,
+    "final_ok": 8,
+    "raw_grounded": 0,
+    "final_grounded": 7,
+    "control": 0,
+    "modes": {
+      "field": 8
+    }
+  },
+  "total": {
+    "n": 72,
+    "alone_ok": 0,
+    "rag_ok": 52,
+    "final_ok": 69,
+    "raw_grounded": 51,
+    "final_grounded": 68,
+    "control": 0,
+    "modes": {
+      "model": 51,
+      "field": 18,
+      "refuse": 3
+    }
+  }
+}
